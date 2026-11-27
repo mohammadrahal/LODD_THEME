@@ -4,7 +4,7 @@
   "private": true,
   "description": "WordPress classic theme for LODD Autonomous Logistics.",
   "scripts": {
-    "build": "npm run build:css && npm run build:mo",
+    "build": "npm run build:css, npm run build:mo",
     "build:css": "node ./scripts/build-css.mjs",
     "build:mo": "node ./scripts/build-mo.mjs",
     "watch:css": "node ./scripts/build-css.mjs --watch"

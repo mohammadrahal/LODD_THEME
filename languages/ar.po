@@ -232,3 +232,15 @@ msgstr "نبحث دائمًا عن أشخاص يطمحون إلى صياغة م�
 msgid "Get in touch"
 msgstr "تواصل معنا"
 
+msgid "Page not found"
+msgstr "الصفحة غير موجودة"
+
+msgid "Sorry, the page you are looking for does not exist or has been moved."
+msgstr "عذرًا، الصفحة التي تبحث عنها غير موجودة أو تم نقلها."
+
+msgid "Back to home"
+msgstr "العودة إلى الرئيسية"
+
+msgid "Terms of use"
+msgstr "شروط الاستخدام"
+

@@ -40,7 +40,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 					aria-label="<?php echo esc_attr( sprintf( /* translators: 1: slide number, 2: total slides. */ __( '%1$d of %2$d', 'lodd-theme' ), $lodd_index + 1, count( $args['cards'] ) ) ); ?>"
 				>
 					<div class="lodd-sector-card__media">
-						<img class="lodd-sector-card__img" src="<?php echo esc_url( $lodd_card['image'] ); ?>" alt="" loading="lazy" decoding="async" draggable="false">
+						<?php lodd_image( $lodd_card['image'], '(min-width: 768px) 467px, 82vw', array( 'class' => 'lodd-sector-card__img', 'draggable' => 'false' ) ); ?>
 					</div>
 					<h3 class="lodd-sector-card__title"><?php echo esc_html( $lodd_card['title'] ); ?></h3>
 					<p class="lodd-sector-card__text mb-0"><?php echo esc_html( $lodd_card['text'] ); ?></p>

@@ -83,6 +83,50 @@ function lodd_acf_image_url( $selector, $fallback_file = '', $post_id = false ) 
 }
 
 /**
+ * Read an ACF image field as {id, url} (see lodd_acf_image_data()).
+ *
+ * @param string    $selector      Field name or key.
+ * @param string    $fallback_file Basename under assets/images/home/.
+ * @param int|false $post_id       Optional post ID.
+ * @return array{id:int, url:string}
+ */
+function lodd_acf_image( $selector, $fallback_file = '', $post_id = false ) {
+	$value = function_exists( 'get_field' ) ? get_field( $selector, $post_id ) : null;
+	return lodd_acf_image_data( $value, $fallback_file );
+}
+
+/**
+ * Normalise an ACF image value (array / ID / URL) into {id, url}.
+ *
+ * With an attachment ID, templates can print a responsive <img> (srcset/sizes)
+ * via lodd_image(); otherwise the theme fallback file URL is used.
+ *
+ * @param mixed  $image         ACF image value.
+ * @param string $fallback_file Basename under assets/images/home/.
+ * @return array{id:int, url:string}
+ */
+function lodd_acf_image_data( $image, $fallback_file = '' ) {
+	$id = 0;
+	if ( is_array( $image ) && ! empty( $image['ID'] ) ) {
+		$id = (int) $image['ID'];
+	} elseif ( is_numeric( $image ) ) {
+		$id = (int) $image;
+	}
+
+	if ( $id && wp_attachment_is_image( $id ) ) {
+		return array(
+			'id'  => $id,
+			'url' => (string) wp_get_attachment_image_url( $id, 'full' ),
+		);
+	}
+
+	return array(
+		'id'  => 0,
+		'url' => lodd_acf_resolve_image( $image, $fallback_file ),
+	);
+}
+
+/**
  * Resolve an ACF file field to a URL.
  *
  * @param string $selector Field name or key.

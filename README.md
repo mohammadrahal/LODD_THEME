@@ -83,6 +83,8 @@ functions.php                 Loads the inc/ modules (nothing else)
 style.css                     Theme header (Text Domain: lodd-theme)
 header.php / footer.php       Site chrome (skip link, nav, language switcher, footer panel)
 index.php                     Generic fallback listing
+404.php                       Translated "page not found" page
+screenshot.png                Theme thumbnail (Appearance → Themes)
 
 inc/
   setup.php                   Text domain, theme supports, menu locations

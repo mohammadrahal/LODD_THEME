@@ -12,13 +12,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 ?>
 <section class="lodd-who-we-are relative overflow-hidden w-full" aria-labelledby="lodd-who-heading">
-	<img
-		class="lodd-who-we-are__img absolute top-0 start-0 w-full h-full"
-		src="<?php echo esc_url( $args['image'] ); ?>"
-		alt=""
-		loading="lazy"
-		decoding="async"
-	>
+	<?php lodd_image( $args['image'], '100vw', array( 'class' => 'lodd-who-we-are__img absolute top-0 start-0 w-full h-full' ) ); ?>
 	<div class="lodd-container lodd-who-we-are__wrap">
 		<div class="lodd-who-we-are__card" data-lodd-reveal>
 			<div class="lodd-who-we-are__body">

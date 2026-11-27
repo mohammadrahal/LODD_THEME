@@ -46,7 +46,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 						</span>
 					</button>
 					<div class="lodd-tech__content" id="<?php echo esc_attr( $lodd_content_id ); ?>"<?php echo $lodd_is_active ? '' : ' hidden'; ?>>
-						<img class="lodd-tech__img" src="<?php echo esc_url( $args['image'] ); ?>" alt="" loading="lazy" decoding="async">
+						<?php lodd_image( $args['image'], '(min-width: 992px) 588px, 100vw', array( 'class' => 'lodd-tech__img' ) ); ?>
 						<div class="lodd-tech__copy">
 							<h3 class="lodd-tech__title"><?php echo esc_html( $lodd_panel['label'] ); ?></h3>
 							<p class="lodd-tech__text mb-0"><?php echo esc_html( $lodd_panel['text'] ); ?></p>

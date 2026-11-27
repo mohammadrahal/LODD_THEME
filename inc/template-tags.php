@@ -55,6 +55,45 @@ function lodd_get_home_image_url( $filename, $fallback = 'who-we-are-drone.png' 
 }
 
 /**
+ * Print an image from lodd_acf_image() data.
+ *
+ * Media Library images go through wp_get_attachment_image(), so WordPress adds
+ * srcset/sizes (and width/height) and browsers download a size that fits the screen.
+ * Theme fallback files are printed as a plain <img>.
+ *
+ * @param array  $image {id, url}.
+ * @param string $sizes Value for the sizes attribute.
+ * @param array  $attr  Extra attributes (class, loading, …).
+ */
+function lodd_image( array $image, $sizes = '100vw', array $attr = array() ) {
+	$attr = array_merge(
+		array(
+			'alt'      => '',
+			'loading'  => 'lazy',
+			'decoding' => 'async',
+			'sizes'    => $sizes,
+		),
+		$attr
+	);
+
+	if ( ! empty( $image['id'] ) ) {
+		echo wp_get_attachment_image( (int) $image['id'], 'full', false, $attr );
+		return;
+	}
+
+	if ( empty( $image['url'] ) ) {
+		return;
+	}
+
+	unset( $attr['sizes'] );
+	$html = '<img src="' . esc_url( $image['url'] ) . '"';
+	foreach ( $attr as $name => $value ) {
+		$html .= ' ' . esc_attr( $name ) . '="' . esc_attr( $value ) . '"';
+	}
+	echo $html . '>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- every part escaped above.
+}
+
+/**
  * CTA button.
  *
  * @param array $button {title, url, target?, style?: white|green}.

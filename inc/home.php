@@ -115,7 +115,7 @@ function lodd_get_home_intro() {
  */
 function lodd_get_home_who_we_are() {
 	return array(
-		'image'   => lodd_acf_image_url( 'home_who_image', 'who-we-are-drone.png' ),
+		'image'   => lodd_acf_image( 'home_who_image', 'who-we-are-drone.png' ),
 		'eyebrow' => lodd_acf_text( 'home_who_eyebrow', __( 'About LODD', 'lodd-theme' ) ),
 		'title'   => lodd_acf_text( 'home_who_title', __( 'Who we are', 'lodd-theme' ) ),
 		'text'    => lodd_acf_text(
@@ -258,7 +258,7 @@ function lodd_get_home_technologies() {
 				. __( 'We procure the best vertical takeoff and landing (VTOL) platforms available domestically and internationally. When we can’t find the vehicle we require, we have the capabilities to develop our own drone platforms in conjunction with partners.', 'lodd-theme' )
 			)
 		),
-		'image'  => lodd_acf_image_url( 'home_tech_image', 'technologies-command.png' ),
+		'image'  => lodd_acf_image( 'home_tech_image', 'technologies-command.png' ),
 		'panels' => $panels,
 	);
 }
@@ -312,7 +312,7 @@ function lodd_get_home_sectors() {
 			'title' => $card['title'],
 			'text'  => $card['text'],
 			'url'   => $card['url'],
-			'image' => lodd_acf_resolve_image( $card['image'], $default['image'] ),
+			'image' => lodd_acf_image_data( $card['image'], $default['image'] ),
 		);
 	}
 
@@ -352,7 +352,7 @@ function lodd_get_home_careers() {
 	);
 
 	return array(
-		'image'  => lodd_acf_image_url( 'home_careers_image', 'careers-lab.jpg' ),
+		'image'  => lodd_acf_image( 'home_careers_image', 'careers-lab.jpg' ),
 		'title'  => lodd_acf_text( 'home_careers_title', __( 'Careers', 'lodd-theme' ) ),
 		'body'   => lodd_acf_html(
 			'home_careers_body',

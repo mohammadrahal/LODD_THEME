@@ -14,7 +14,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 <section class="lodd-careers" aria-labelledby="lodd-careers-heading">
 	<div class="lodd-container">
 		<div class="lodd-careers__stage">
-			<img class="lodd-careers__img" src="<?php echo esc_url( $args['image'] ); ?>" alt="" loading="lazy" decoding="async">
+			<?php lodd_image( $args['image'], '(min-width: 1920px) 1440px, 100vw', array( 'class' => 'lodd-careers__img' ) ); ?>
 			<div class="lodd-careers__card" data-lodd-reveal>
 				<h2 id="lodd-careers-heading" class="lodd-careers__title"><?php echo esc_html( $args['title'] ); ?></h2>
 				<div class="lodd-careers__text">

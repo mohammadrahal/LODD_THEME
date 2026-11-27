@@ -15,6 +15,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 function lodd_theme_setup() {
 	load_theme_textdomain( 'lodd-theme', get_template_directory() . '/languages' );
 
+	add_theme_support( 'automatic-feed-links' );
 	add_theme_support( 'title-tag' );
 	add_theme_support( 'post-thumbnails' );
 	add_theme_support(
@@ -31,3 +32,8 @@ function lodd_theme_setup() {
 	);
 }
 add_action( 'after_setup_theme', 'lodd_theme_setup' );
+
+/*
+ * The site has no comments, so don't advertise a comments feed in <head>.
+ */
+add_filter( 'feed_links_show_comments_feed', '__return_false' );

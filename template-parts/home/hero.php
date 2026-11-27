@@ -11,7 +11,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 ?>
-<section class="container mx-auto lodd-hero relative text-white overflow-hidden flex items-end">
+<section class="lodd-hero relative w-full text-white overflow-hidden flex items-end">
 	<div
 		class="lodd-hero__media"
 		aria-hidden="true"
@@ -33,7 +33,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 		<div class="lodd-hero__overlay"></div>
 	</div>
 
-	<div class="container mx-auto relative lodd-hero__container">
+	<div class="container relative w-full lodd-hero__container">
 		<h1 class="lodd-hero__title text-white mb-0">
 			<?php echo esc_html( $args['title'] ); ?>
 		</h1>

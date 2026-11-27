@@ -54,17 +54,158 @@
 	box-shadow: 0 -6px 0 currentColor, 0 6px 0 currentColor;
 }
 
-.lodd-main-nav {
-	display: none;
+.lodd-nav-backdrop {
+	position: fixed;
+	inset: 0;
+	z-index: 1035;
+	border: 0;
+	padding: 0;
+	margin: 0;
+	background: rgba(0, 0, 0, 0.55);
+	opacity: 0;
+	visibility: hidden;
+	pointer-events: none;
+	transition: opacity 0.35s ease, visibility 0.35s ease;
 }
 
-.lodd-main-nav.is-open {
-	display: block;
+.lodd-nav-backdrop.is-visible {
+	opacity: 1;
+	visibility: visible;
+	pointer-events: auto;
+}
+
+@media (max-width: 1023.98px) {
+	body.lodd-nav-open {
+		overflow: hidden;
+	}
+
+	.lodd-site-header {
+		position: relative;
+		z-index: 1040;
+	}
+
+	body.lodd-nav-open .lodd-site-header {
+		z-index: 1050;
+	}
+
+	.lodd-home body.lodd-nav-open .lodd-site-header--overlay {
+		z-index: 1050;
+	}
+
+	.lodd-main-nav {
+		position: fixed;
+		top: 0;
+		left: 0;
+		z-index: 2;
+		display: flex;
+		flex-direction: column;
+		width: 100%;
+		max-width: 22.5rem;
+		height: 100dvh;
+		padding: 5.25rem 1.5rem 2rem;
+		overflow-y: auto;
+		background: rgba(0, 0, 0, 0.92);
+		box-shadow: 4px 0 24px rgba(0, 0, 0, 0.25);
+		transform: translateX(-100%);
+		visibility: hidden;
+		pointer-events: none;
+		transition:
+			transform 0.35s ease,
+			visibility 0.35s ease;
+	}
+
+	.lodd-main-nav.is-open {
+		transform: translateX(0);
+		visibility: visible;
+		pointer-events: auto;
+	}
+
+	/* hidden must not override open drawer (UA display:none on [hidden]). */
+	.lodd-main-nav.is-open[hidden] {
+		display: flex !important;
+	}
+
+	.lodd-navbar-inner {
+		display: flex;
+		flex: 1;
+		flex-direction: column;
+		justify-content: space-between;
+		gap: 2rem;
+		min-height: 0;
+	}
+
+	.lodd-navbar-inner .lodd-nav-list {
+		flex: 1;
+		justify-content: center;
+		gap: 0.35rem;
+	}
+
+	.lodd-navbar-actions {
+		width: 100%;
+		margin-top: 0;
+		padding-top: 1.25rem;
+		border-top: 1px solid rgba(255, 255, 255, 0.12);
+	}
+
+	.lodd-navbar-actions .lodd-header-cta {
+		width: 100%;
+		max-width: 12.5rem;
+	}
 }
 
 @media (min-width: 1024px) {
+	.lodd-nav-backdrop {
+		display: none !important;
+	}
+
 	.lodd-main-nav {
+		position: static;
 		display: flex !important;
+		flex-direction: row;
+		width: auto;
+		max-width: none;
+		height: auto;
+		padding: 0;
+		overflow: visible;
+		background: transparent;
+		box-shadow: none;
+		transform: none;
+		visibility: visible;
+		pointer-events: auto;
+	}
+
+	.lodd-site-header__inner {
+		position: relative;
+	}
+
+	.lodd-navbar-inner {
+		flex-direction: row;
+		align-items: center;
+		justify-content: flex-end;
+	}
+
+	/* Center link row on the header bar, not only the space beside the logo */
+	.lodd-navbar-inner .lodd-nav-list {
+		position: absolute;
+		inset-inline-start: 50%;
+		top: 50%;
+		z-index: 1;
+		translate: -50% -50%;
+		margin-inline: 0;
+	}
+
+	.lodd-navbar-actions {
+		position: relative;
+		z-index: 2;
+		width: auto;
+		margin-inline-start: 0;
+		padding-top: 0;
+		border-top: 0;
+	}
+
+	.lodd-navbar-actions .lodd-header-cta {
+		width: auto;
+		max-width: none;
 	}
 }
 
@@ -113,7 +254,19 @@
 }
 
 .lodd-site-footer__grid {
-	@apply grid grid-cols-1 items-start gap-8 md:grid-cols-[1fr_1fr_auto];
+	@apply grid grid-cols-1 items-start gap-10 md:grid-cols-4 md:gap-8;
+}
+
+.lodd-site-footer__brand {
+	@apply justify-self-start;
+}
+
+.lodd-site-footer__menu-col {
+	@apply flex min-w-0 flex-col items-start justify-self-start;
+}
+
+.lodd-site-footer__menu-title {
+	@apply mb-4 w-full self-start text-start text-base font-medium leading-tight text-lodd-charcoal;
 }
 
 .lodd-site-footer__brand img {
@@ -127,7 +280,7 @@
 }
 
 .lodd-site-footer__menu {
-	@apply grid gap-3;
+	@apply grid gap-5;
 }
 
 .lodd-site-footer__link,
@@ -141,24 +294,132 @@
 }
 
 .lodd-site-footer__social {
-	@apply flex gap-6 md:flex-col;
+	display: grid;
+	grid-auto-flow: column;
+	grid-auto-columns: 20px;
+	align-items: center;
+	gap: 1.5rem;
 }
 
 .lodd-site-footer__social a {
-	@apply flex text-lodd-charcoal hover:-translate-y-0.5 hover:text-lodd-green focus-visible:-translate-y-0.5 focus-visible:text-lodd-green;
+	@apply flex size-5 items-center justify-center text-lodd-charcoal hover:-translate-y-0.5 hover:text-lodd-green focus-visible:-translate-y-0.5 focus-visible:text-lodd-green;
 	transition: color 0.15s ease, translate 0.2s ease;
 }
 
 .lodd-social-icon {
-	@apply block size-5;
+	@apply block size-5 max-h-full max-w-full;
 }
 
 .lodd-site-footer__legal {
-	@apply flex flex-wrap items-center justify-between gap-x-6 gap-y-3 pt-5 pb-6 text-sm text-lodd-charcoal/75;
+	@apply grid grid-cols-1 items-center gap-3 pb-2 pt-6 text-sm text-lodd-charcoal/75 md:grid-cols-3 md:gap-6;
+}
+
+.lodd-site-footer__copy {
+	@apply text-start;
 }
 
 .lodd-site-footer__legal-menu {
-	@apply flex flex-wrap gap-6;
+	@apply contents;
+}
+
+.lodd-site-footer__legal-menu > li:first-child {
+	@apply justify-self-start md:justify-self-center;
+}
+
+.lodd-site-footer__legal-menu > li:last-child {
+	@apply justify-self-start md:justify-self-end;
+}
+
+.lodd-site-footer__panel .lodd-rule--footer {
+	margin-top: clamp(2rem, 4vw, 3.5rem);
+	margin-bottom: 0;
+}
+
+/* Section divider: dashed rule with drone mark and column ticks (Figma home + footer) */
+.lodd-rule {
+	margin-top: clamp(2.5rem, 5vw, 5rem);
+}
+
+.lodd-rule__inner {
+	position: relative;
+	min-height: 48px;
+	--lodd-rule-dash: color-mix(in srgb, var(--color-lodd-charcoal) 35%, transparent);
+	--lodd-rule-gap: 10px;
+}
+
+.lodd-rule__inner::before {
+	content: "";
+	position: absolute;
+	inset-block-start: 0;
+	inset-inline: 0;
+	height: 1px;
+	background-image: repeating-linear-gradient(
+		to right,
+		var(--lodd-rule-dash) 0,
+		var(--lodd-rule-dash) 6px,
+		transparent 6px,
+		transparent var(--lodd-rule-gap)
+	);
+	background-size: var(--lodd-rule-gap) 1px;
+	animation: lodd-rule-marquee 0.85s linear infinite;
+}
+
+.lodd-rule--dark .lodd-rule__inner {
+	--lodd-rule-dash: color-mix(in srgb, #fff 35%, transparent);
+}
+
+[dir="rtl"] .lodd-rule__inner::before {
+	animation-direction: reverse;
+}
+
+@keyframes lodd-rule-marquee {
+	to {
+		background-position: var(--lodd-rule-gap) 0;
+	}
+}
+
+.lodd-rule__drone {
+	position: absolute;
+	inset-block-start: 0;
+	inset-inline-start: 0;
+	z-index: 1;
+	width: 48px;
+	height: 48px;
+	translate: 0 -50%;
+	animation: lodd-rule-drone 14s ease-in-out infinite alternate;
+	will-change: inset-inline-start;
+}
+
+@keyframes lodd-rule-drone {
+	from {
+		inset-inline-start: 0;
+	}
+
+	to {
+		inset-inline-start: calc(100% - 48px);
+	}
+}
+
+.lodd-rule__tick {
+	position: absolute;
+	inset-block-start: 0;
+	width: 7px;
+	height: 7px;
+	background-color: var(--color-lodd-charcoal);
+	translate: 0 -50%;
+}
+
+.lodd-rule__tick--mid {
+	inset-inline-start: 50%;
+	translate: -50% -50%;
+}
+
+.lodd-rule__tick--end {
+	inset-inline-end: 0;
+}
+
+.lodd-rule--dark .lodd-rule__tick {
+	background-color: #fff;
 }
 
 /* Button arrow nudges toward the reading direction on hover */
@@ -190,7 +451,12 @@
 
 @media (prefers-reduced-motion: reduce) {
 	.lodd-btn-figma__arrow,
-	.lodd-site-footer__social a {
+	.lodd-site-footer__social a,
+	.lodd-rule__inner::before,
+	.lodd-rule__drone,
+	.lodd-main-nav,
+	.lodd-nav-backdrop {
+		animation: none;
 		transition: none;
 	}
 }

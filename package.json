@@ -7,10 +7,13 @@
     "build": "npm run build:css, npm run build:mo",
     "build:css": "node ./scripts/build-css.mjs",
     "build:mo": "node ./scripts/build-mo.mjs",
-    "watch:css": "node ./scripts/build-css.mjs --watch"
+    "watch:css": "node ./scripts/build-css.mjs --watch",
+    "compress:images": "node ./scripts/compress-images.mjs"
   },
   "devDependencies": {
     "@tailwindcss/cli": "^4.3.5",
+    "jimp": "^1.6.0",
+    "svgo": "^4.0.0",
     "tailwindcss": "^4.3.5"
   }
 }

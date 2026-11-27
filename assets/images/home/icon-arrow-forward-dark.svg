@@ -1,10 +1,1 @@
-<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-<g id="arrow_forward">
-<mask id="mask0_0_195" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="20" height="20">
-<rect id="Bounding box" width="20" height="20" fill="#D9D9D9"/>
-</mask>
-<g mask="url(#mask0_0_195)">
-<path id="arrow_forward_2" d="M13.125 10.75H4V9.25H13.125L8.9375 5.0625L10 4L16 10L10 16L8.9375 14.9375L13.125 10.75Z" fill="#43525A"/>
-</g>
-</g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" overflow="visible" preserveAspectRatio="none" style="display:block" viewBox="0 0 20 20"><mask id="a" width="20" height="20" x="0" y="0" maskUnits="userSpaceOnUse" style="mask-type:alpha"><path fill="#d9d9d9" d="M0 0h20v20H0z"/></mask><g mask="url(#a)"><path fill="#43525a" d="M13.125 10.75H4v-1.5h9.125L8.938 5.063 10 4l6 6-6 6-1.062-1.062z"/></g></svg>

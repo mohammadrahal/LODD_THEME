@@ -47,3 +47,4 @@ if ( lodd_is_home_page() ) {
 		</div>
 	</div>
 </header>
+<div class="lodd-nav-backdrop" data-lodd-nav-backdrop hidden></div>

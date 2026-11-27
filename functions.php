@@ -9,7 +9,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'LODD_THEME_VERSION', '2.0.0' );
+define( 'LODD_THEME_VERSION', '2.1.1' );
 
 $lodd_includes = array(
 	'inc/setup.php',         // Text domain, theme supports, menu locations.

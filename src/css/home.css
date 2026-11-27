@@ -100,7 +100,7 @@
 
 .lodd-hero__video-toggle {
 	position: absolute;
-	inset-inline-end: var(--container-pad);
+	inset-inline-end: 0;
 	bottom: 0;
 	z-index: 2;
 	width: 51px;
@@ -767,9 +767,27 @@
 	font-family: var(--font-readex);
 	font-size: clamp(1.5rem, 1.67vw, 2rem);
 	font-weight: 500;
-	line-height: 1;
+	line-height: 1.25;
 	letter-spacing: -0.03em;
 	color: var(--color-lodd-charcoal);
+}
+
+@media (max-width: 767.98px) {
+	.lodd-news-cta {
+		min-height: 0;
+		padding-block: 2rem;
+	}
+
+	.lodd-news-cta__inner {
+		flex-direction: column;
+		align-items: center;
+		gap: 1.25rem;
+	}
+
+	.lodd-news-cta__title {
+		line-height: 1.4;
+		max-width: 22rem;
+	}
 }
 
 .lodd-news-cta + .lodd-rule {
@@ -793,7 +811,7 @@
 	content: "";
 	position: absolute;
 	inset: 0;
-	background: rgba(0, 0, 0, 0.2);
+	background: rgba(0, 0, 0, 0.35);
 	pointer-events: none;
 }
 
@@ -814,9 +832,9 @@
 	width: min(662px, calc(100% - 96px));
 	min-height: 377px;
 	padding: 37px 45px;
-	background: rgba(255, 255, 255, 0.21);
-	backdrop-filter: blur(17px);
-	-webkit-backdrop-filter: blur(17px);
+	background: rgba(67, 82, 90, 0.55);
+	backdrop-filter: blur(20px);
+	-webkit-backdrop-filter: blur(20px);
 	border-radius: var(--radius-lodd-card);
 	color: #fff;
 }
@@ -1014,6 +1032,10 @@
 :lang(ar) .lodd-careers__title {
 	letter-spacing: 0;
 	text-transform: none;
+}
+
+:lang(ar) .lodd-news-cta__title {
+	line-height: 1.5;
 }
 
 :lang(ar) .lodd-hero__title,

@@ -244,3 +244,12 @@ msgstr "العودة إلى الرئيسية"
 msgid "Terms of use"
 msgstr "شروط الاستخدام"
 
+msgid "Quick Links"
+msgstr "روابط سريعة"
+
+msgid "Contact"
+msgstr "اتصل بنا"
+
+msgid "Follow us"
+msgstr "تابعنا"
+

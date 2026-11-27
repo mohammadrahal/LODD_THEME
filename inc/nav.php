@@ -15,7 +15,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 /**
  * Fallback links per menu location: page slug => English label.
  *
- * @param string $location primary|footer|legal.
+ * @param string $location primary|footer|footer_quick|footer_contact|legal.
  * @return array<string, string>
  */
 function lodd_get_fallback_menu_items( $location ) {
@@ -31,10 +31,19 @@ function lodd_get_fallback_menu_items( $location ) {
 			'home_page' => 'Home',
 			'about'     => 'About',
 			'solutions' => 'Solutions',
-			'sectors'   => 'Sectors',
 			'news'      => 'News',
 			'careers'   => 'Careers',
 			'contact'   => 'Contact',
+		),
+		'footer_quick'   => array(
+			'home_page' => 'Home',
+			'about'     => 'About',
+			'solutions' => 'Solutions',
+		),
+		'footer_contact' => array(
+			'contact' => 'Contact',
+			'news'    => 'News',
+			'careers' => 'Careers',
 		),
 		'legal'   => array(
 			'terms-of-use'   => 'Terms of use',
@@ -97,13 +106,32 @@ function lodd_nav_menu_link_attributes( $atts, $item, $args ) {
 add_filter( 'nav_menu_link_attributes', 'lodd_nav_menu_link_attributes', 10, 3 );
 
 /**
+ * Footer column menu: dedicated location, else legacy footer, else theme fallback.
+ *
+ * @param string $part quick|contact.
+ */
+function lodd_footer_menu_location( $part ) {
+	$map = array(
+		'quick'   => 'footer_quick',
+		'contact' => 'footer_contact',
+	);
+	if ( isset( $map[ $part ] ) && has_nav_menu( $map[ $part ] ) ) {
+		return $map[ $part ];
+	}
+	if ( 'quick' === $part && has_nav_menu( 'footer' ) ) {
+		return 'footer';
+	}
+	return $map[ $part ];
+}
+
+/**
  * Header navigation: primary links, language switcher, contact CTA.
  */
 function lodd_primary_nav() {
 	?>
 	<div class="lodd-navbar-inner w-full lg:flex lg:items-center">
-		<?php lodd_render_menu( 'primary', 'lodd-nav-list list-none m-0 p-0 flex flex-col lg:flex-row lg:mx-auto lg:items-center text-center lg:text-start', 'lodd-nav-link' ); ?>
-		<div class="lodd-navbar-actions flex flex-wrap items-center justify-center gap-3 mt-3 lg:mt-0 lg:ms-auto">
+		<?php lodd_render_menu( 'primary', 'lodd-nav-list list-none m-0 p-0 flex flex-col lg:flex-row lg:items-center text-center lg:text-start', 'lodd-nav-link' ); ?>
+		<div class="lodd-navbar-actions flex flex-col items-center gap-4 mt-3 lg:mt-0 lg:flex-row lg:flex-wrap lg:gap-3">
 			<?php lodd_render_language_switcher(); ?>
 			<a class="lodd-header-cta" href="<?php echo esc_url( lodd_pll_page_url( 'contact' ) ); ?>">
 				<?php lodd_e( 'Contact us' ); ?>

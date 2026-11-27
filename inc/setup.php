@@ -25,9 +25,11 @@ function lodd_theme_setup() {
 
 	register_nav_menus(
 		array(
-			'primary' => __( 'Primary menu', 'lodd-theme' ),
-			'footer'  => __( 'Footer menu', 'lodd-theme' ),
-			'legal'   => __( 'Footer legal links', 'lodd-theme' ),
+			'primary'        => __( 'Primary menu', 'lodd-theme' ),
+			'footer'         => __( 'Footer menu (legacy)', 'lodd-theme' ),
+			'footer_quick'   => __( 'Footer quick links', 'lodd-theme' ),
+			'footer_contact' => __( 'Footer contact', 'lodd-theme' ),
+			'legal'          => __( 'Footer legal links', 'lodd-theme' ),
 		)
 	);
 }

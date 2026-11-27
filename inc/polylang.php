@@ -119,6 +119,8 @@ function lodd_arabic_strings() {
 		'News'                => 'الأخبار',
 		'Careers'             => 'الوظائف',
 		'Contact'             => 'تواصل معنا',
+		'Quick Links'         => 'روابط سريعة',
+		'Follow us'           => 'تابعنا',
 		'Contact us'          => 'اتصل بنا',
 		'LinkedIn'            => 'لينكدإن',
 		'Footer'              => 'تذييل الموقع',

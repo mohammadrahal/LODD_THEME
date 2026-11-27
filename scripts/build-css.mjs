@@ -5,7 +5,7 @@ import path from 'node:path';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const input = path.join(root, 'src', 'input.css');
-const output = path.join(root, 'assets', 'css', 'tailwind.css');
+const output = path.join(root, 'assets', 'css', 'theme.css');
 const cli = path.join(root, 'node_modules', '@tailwindcss', 'cli', 'dist', 'index.mjs');
 const watch = process.argv.includes('--watch');
 

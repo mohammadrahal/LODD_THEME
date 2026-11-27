@@ -12,7 +12,7 @@ alwaysApply: true
 - **Home / main frame node:** `4739:1649` (frame **V2**, URL `node-id=4739-1649`)
 - **Hero frame (reference):** `4739:1648`
 
-When Figma MCP is connected, `create_session` on this file key, then read the home frame first (`4739:1649`), list child sections top-to-bottom, then implement markup in `template-parts/home/<section>.php`, data/ACF fallbacks in `inc/home.php`, and styles in `assets/css/lodd-home.css` (enqueued in `inc/enqueue.php`).
+When Figma MCP is connected, `create_session` on this file key, then read the home frame first (`4739:1649`), list child sections top-to-bottom, then implement markup in `template-parts/home/<section>.php`, data/ACF fallbacks in `inc/home.php`, and styles in `src/css/home.css` (Tailwind components layer; build with `npm run build:css`).
 
 ## Brand tokens (from MCP design context on `4739:1649`)
 
@@ -39,5 +39,5 @@ Do not paste full SVG exports with embedded base64 into chat. Prefer MCP, `tools
 ## After Figma sync
 
 - Match spacing/typography from Figma inspect values, not guesses.
-- Keep section markup in `template-parts/home/`, data in `inc/home.php`, home-only CSS in `assets/css/lodd-home.css`. Use logical CSS properties (inline-start/end) so RTL mirrors automatically.
+- Keep section markup in `template-parts/home/`, data in `inc/home.php`, section CSS in `src/css/home.css` (tokens only from `@theme` in `src/input.css`). Use logical CSS properties (inline-start/end) so RTL mirrors automatically.
 - Assets are versioned by file mtime (`lodd_asset_version()`); no manual cache busting needed.

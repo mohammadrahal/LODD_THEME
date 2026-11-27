@@ -55,7 +55,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 					cx="25.5"
 					cy="25.5"
 					r="23.5"
-					stroke="var(--lodd-accent)"
+					stroke="var(--color-lodd-green)"
 					stroke-width="4"
 					pathLength="100"
 					stroke-dasharray="25 75"

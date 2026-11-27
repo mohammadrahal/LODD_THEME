@@ -21,7 +21,10 @@ function lodd_asset_version( $relative_path ) {
 }
 
 /**
- * Site-wide assets: fonts, Tailwind utilities, global tokens, nav script.
+ * Site-wide assets: fonts, the compiled Tailwind stylesheet, nav script.
+ *
+ * assets/css/theme.css is built from src/input.css (Tailwind utilities + the
+ * components layer in src/css/). Run `npm run build:css` after editing.
  */
 function lodd_enqueue_assets() {
 	$theme_uri = get_template_directory_uri();
@@ -33,9 +36,7 @@ function lodd_enqueue_assets() {
 		null // phpcs:ignore WordPress.WP.EnqueuedResourceParameters.MissingVersion -- Google Fonts URL is versioned by its query.
 	);
 
-	wp_enqueue_style( 'lodd-tailwind', $theme_uri . '/assets/css/tailwind.css', array( 'lodd-fonts' ), lodd_asset_version( 'assets/css/tailwind.css' ) );
-	wp_enqueue_style( 'lodd-global', $theme_uri . '/assets/css/lodd-global.css', array( 'lodd-tailwind' ), lodd_asset_version( 'assets/css/lodd-global.css' ) );
-	wp_enqueue_style( 'lodd-style', get_stylesheet_uri(), array( 'lodd-global' ), LODD_THEME_VERSION );
+	wp_enqueue_style( 'lodd-theme', $theme_uri . '/assets/css/theme.css', array( 'lodd-fonts' ), lodd_asset_version( 'assets/css/theme.css' ) );
 
 	wp_enqueue_script(
 		'lodd-nav',
@@ -51,7 +52,7 @@ function lodd_enqueue_assets() {
 add_action( 'wp_enqueue_scripts', 'lodd_enqueue_assets' );
 
 /**
- * Home-only assets: section styles, hero video control, interactions, scroll reveal.
+ * Home-only scripts: hero video control, interactions, scroll reveal.
  */
 function lodd_enqueue_home_assets() {
 	if ( ! lodd_is_home_page() ) {
@@ -59,8 +60,6 @@ function lodd_enqueue_home_assets() {
 	}
 
 	$theme_uri = get_template_directory_uri();
-
-	wp_enqueue_style( 'lodd-home', $theme_uri . '/assets/css/lodd-home.css', array( 'lodd-global' ), lodd_asset_version( 'assets/css/lodd-home.css' ) );
 
 	foreach ( array( 'lodd-hero-video', 'lodd-home-sections', 'lodd-reveal' ) as $handle ) {
 		wp_enqueue_script(

@@ -53,7 +53,7 @@ The compiled CSS and `.mo` files are committed, so this is only needed after you
 
 ```bash
 npm install
-npm run build        # Tailwind (src/input.css → assets/css/tailwind.css) + translations (.po → .mo)
+npm run build        # Tailwind (src/input.css → assets/css/theme.css) + translations (.po → .mo)
 npm run watch:css    # rebuild Tailwind on change
 ```
 
@@ -103,13 +103,15 @@ template-parts/
   components/*.php            Button, section divider, section head, social icon
 
 assets/
-  css/lodd-global.css         Tokens, header, footer, buttons
-  css/lodd-home.css           Homepage sections, interactions, RTL, Arabic typography
-  css/tailwind.css            Compiled Tailwind utilities (do not edit)
+  css/theme.css               Compiled stylesheet (built from src/, do not edit)
   js/lodd-nav.js              Mobile menu toggle
   js/lodd-hero-video.js       Hero video autoplay + play/pause control
   js/lodd-home-sections.js    Technologies accordion + sectors slider
   js/lodd-reveal.js           Scroll-reveal animations
+src/
+  input.css                   Tailwind entry: @theme design tokens (single source) + imports
+  css/global.css              Components layer: header, nav, switcher, buttons, footer (@apply)
+  css/home.css                Components layer: homepage sections, animations, RTL, Arabic typography
 languages/
   lodd-theme.pot, ar.po, ar.mo  Theme translations (Arabic fallbacks for every default string)
 scripts/
@@ -119,6 +121,14 @@ scripts/
 **Data flow:** `templates/template-home.php` → `lodd_render_home_sections()` → for each section, `lodd_get_home_{section}()` reads ACF with a translated fallback → `get_template_part( 'template-parts/home/{section}', null, $data )`. Markup and data are kept separate, and every value is escaped at output.
 
 ---
+
+### Styling approach
+
+Everything compiles through **Tailwind CSS v4** into one minified file (`assets/css/theme.css`):
+
+- **Design tokens** (brand colours, fonts, radii, the Figma 240px gutter) are defined once in `@theme` (`src/input.css`). They are available as utilities (`bg-lodd-green`, `px-gutter`, `rounded-lodd-card`, `font-readex`) and as CSS variables (`var(--color-lodd-green)`).
+- **Templates** use utilities for layout (grid, flex, spacing, positioning).
+- **Components layer** (`src/css/`, imported with `layer(components)`): reusable Figma components. Simple rules use `@apply`. Plain CSS is kept for things utilities express poorly: keyframe animations, state selectors (`.is-active`, `.is-revealed`), `:lang(ar)` and RTL rules, `prefers-reduced-motion`, and fluid `clamp()` values taken from Figma.
 
 ## 5. Arabic & RTL
 

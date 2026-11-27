@@ -11,4 +11,4 @@ Text Domain: lodd-theme
 Domain Path: /languages
 */
 
-/* Styles live in assets/css/ (Tailwind utilities, global tokens, home sections). */
+/* Styles: src/input.css (Tailwind) → assets/css/theme.css. This file only holds the theme header. */

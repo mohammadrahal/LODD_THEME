@@ -1,0 +1,202 @@
+/**
+ * Site chrome and shared components (header, nav, language switcher, buttons, footer).
+ * Tokens come from @theme in src/input.css; simple declarations use @apply.
+ */
+
+/* Shared content width: 1440px + Figma gutters */
+.lodd-container {
+	@apply mx-auto box-border w-full px-gutter;
+	max-width: min(100%, calc(1440px + 2 * var(--spacing-gutter)));
+}
+
+/* Figma CTAs — Frame 756/758: 5px radius, 26×13 pad, 16px Readex, 23px gap */
+.lodd-btn-figma {
+	@apply inline-flex items-center justify-center gap-[23px] border-0 px-[26px] py-[13px] rounded-lodd-btn font-readex text-base font-normal leading-[1.4] no-underline whitespace-nowrap;
+	transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.lodd-btn-figma__arrow {
+	@apply block size-5 shrink-0;
+}
+
+.lodd-btn-figma--green {
+	@apply bg-lodd-green text-white hover:bg-lodd-green-dark hover:text-white focus-visible:bg-lodd-green-dark;
+}
+
+.lodd-btn-figma--white {
+	@apply bg-white text-lodd-charcoal hover:bg-lodd-grey-50 focus-visible:bg-lodd-grey-50;
+}
+
+/* Header Contact us — Figma 170×48, 5px, green outline, 18px */
+.lodd-header-cta {
+	@apply inline-flex min-h-12 min-w-[170px] items-center justify-center rounded-lodd-btn border border-lodd-green bg-transparent px-5 font-readex text-lg font-normal leading-[1.15] text-lodd-green no-underline;
+	@apply hover:bg-lodd-green hover:text-white focus-visible:bg-lodd-green focus-visible:text-white;
+}
+
+/* Header (logo asset sits on black) */
+.lodd-site-header {
+	@apply bg-black py-3;
+}
+
+.lodd-site-header__inner {
+	@apply max-w-full px-gutter;
+}
+
+.lodd-logo {
+	@apply block h-10 w-auto max-w-full;
+}
+
+.lodd-site-header .lodd-logo {
+	@apply lg:h-11;
+}
+
+.lodd-nav-link {
+	@apply block px-3 py-2 text-[0.9375rem] tracking-[0.02em] text-white/90 no-underline hover:text-lodd-green focus-visible:text-lodd-green;
+	transition: color 0.15s ease;
+}
+
+.lodd-nav-toggle__icon {
+	@apply block h-0.5 w-6 bg-current;
+	box-shadow: 0 -6px 0 currentColor, 0 6px 0 currentColor;
+}
+
+.lodd-main-nav {
+	display: none;
+}
+
+.lodd-main-nav.is-open {
+	display: block;
+}
+
+@media (min-width: 1024px) {
+	.lodd-main-nav {
+		display: flex !important;
+	}
+}
+
+/* Language switcher: always EN (left) then AR (right), even on Arabic pages */
+.lodd-lang-switcher {
+	direction: ltr;
+	unicode-bidi: isolate;
+}
+
+.lodd-lang-switcher__list {
+	@apply flex flex-row items-center gap-2.5;
+}
+
+.lodd-lang-switcher__item {
+	@apply flex items-center;
+}
+
+.lodd-lang-switcher__item + .lodd-lang-switcher__item::before {
+	@apply mr-2.5 inline-block h-3.5 w-px bg-white/35;
+	content: "";
+}
+
+.lodd-lang-switcher__link,
+.lodd-lang-switcher__current {
+	@apply text-[0.8125rem] font-semibold tracking-[0.06em] no-underline;
+}
+
+.lodd-lang-switcher__link {
+	@apply text-white/65 hover:text-lodd-green focus-visible:text-lodd-green;
+	transition: color 0.15s ease;
+}
+
+.lodd-lang-switcher__current {
+	@apply text-white;
+}
+
+/* Footer — Figma V2 Rectangle 1295: #43525A @ 10% panel, logo / menu / social column */
+.lodd-site-footer {
+	@apply font-readex text-lodd-charcoal;
+}
+
+.lodd-site-footer__panel {
+	@apply rounded-lodd-card bg-lodd-charcoal/10;
+	margin-inline: clamp(0.5rem, 2vw, 1rem);
+	padding-block: clamp(2.5rem, 4vw, 4.5rem);
+}
+
+.lodd-site-footer__grid {
+	@apply grid grid-cols-1 items-start gap-8 md:grid-cols-[1fr_1fr_auto];
+}
+
+.lodd-site-footer__brand img {
+	@apply block h-auto w-[103px];
+}
+
+.lodd-site-footer__menu,
+.lodd-site-footer__legal-menu,
+.lodd-site-footer__social {
+	@apply m-0 list-none p-0;
+}
+
+.lodd-site-footer__menu {
+	@apply grid gap-3;
+}
+
+.lodd-site-footer__link,
+.lodd-site-footer__legal-link {
+	@apply text-inherit no-underline hover:text-lodd-green focus-visible:text-lodd-green;
+	transition: color 0.15s ease;
+}
+
+.lodd-site-footer__link {
+	@apply text-base;
+}
+
+.lodd-site-footer__social {
+	@apply flex gap-6 md:flex-col;
+}
+
+.lodd-site-footer__social a {
+	@apply flex text-lodd-charcoal hover:-translate-y-0.5 hover:text-lodd-green focus-visible:-translate-y-0.5 focus-visible:text-lodd-green;
+	transition: color 0.15s ease, translate 0.2s ease;
+}
+
+.lodd-social-icon {
+	@apply block size-5;
+}
+
+.lodd-site-footer__legal {
+	@apply flex flex-wrap items-center justify-between gap-x-6 gap-y-3 pt-5 pb-6 text-sm text-lodd-charcoal/75;
+}
+
+.lodd-site-footer__legal-menu {
+	@apply flex flex-wrap gap-6;
+}
+
+/* Button arrow nudges toward the reading direction on hover */
+.lodd-btn-figma__arrow {
+	transition: translate 0.2s ease;
+}
+
+.lodd-btn-figma:hover .lodd-btn-figma__arrow,
+.lodd-btn-figma:focus-visible .lodd-btn-figma__arrow {
+	translate: 4px 0;
+}
+
+[dir="rtl"] .lodd-btn-figma:hover .lodd-btn-figma__arrow,
+[dir="rtl"] .lodd-btn-figma:focus-visible .lodd-btn-figma__arrow {
+	translate: -4px 0;
+}
+
+/* Skip link (visible on keyboard focus) */
+.lodd-skip-link {
+	@apply absolute -top-[100px] start-4 z-[2000] rounded-lodd-btn bg-lodd-green px-4 py-3 text-white no-underline focus:top-4;
+}
+
+/* Arabic: Readex Pro covers Arabic glyphs; avoid tracking on Arabic text */
+:lang(ar) .lodd-nav-link,
+:lang(ar) .lodd-header-cta {
+	font-family: var(--font-readex);
+	letter-spacing: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.lodd-btn-figma__arrow,
+	.lodd-site-footer__social a {
+		transition: none;
+	}
+}

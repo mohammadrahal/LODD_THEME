@@ -1,9 +1,24 @@
+/**
+ * LODD theme stylesheet — single Tailwind entry point.
+ *
+ * Build: npm run build:css → assets/css/theme.css
+ *
+ * - Design tokens live ONLY in @theme below (colors, fonts, radii, gutter).
+ *   Tailwind exposes them as utilities (bg-lodd-green, px-gutter, rounded-lodd-card…)
+ *   and as CSS variables (var(--color-lodd-green)…) for the component layer.
+ * - Templates use utilities for layout; design-specific pieces (Figma components,
+ *   animations, RTL/Arabic rules) live in the components layer.
+ */
+
 @import "tailwindcss";
+@import "./css/global.css" layer(components);
+@import "./css/home.css" layer(components);
 
 @source "../**/*.php";
 @source "../assets/js/**/*.js";
 
-@theme {
+/* `static` emits every token as a CSS variable, even if no utility uses it. */
+@theme static {
 	--color-lodd-green: #00ad7c;
 	--color-lodd-green-dark: #009668;
 	--color-lodd-charcoal: #43525a;
@@ -18,4 +33,15 @@
 
 	--radius-lodd-btn: 5px;
 	--radius-lodd-card: 8px;
+
+	/* Figma 1920px frame: 240px side gutter, scaling down to 20px. Utility: px-gutter. */
+	--spacing-gutter: clamp(1.25rem, 12.5vw, 240px);
+}
+
+@layer base {
+	/* Arabic: Readex Pro covers Arabic glyphs; no tracking on joined script. */
+	:lang(ar) body {
+		font-family: var(--font-readex);
+		letter-spacing: 0;
+	}
 }

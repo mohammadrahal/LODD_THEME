@@ -8,7 +8,7 @@
 get_header();
 ?>
 
-<main id="main" class="lodd-container grow flex items-center py-24">
+<main id="main" class="container mx-auto grow flex items-center py-24">
 	<div class="max-w-2xl">
 		<p class="font-readex text-lodd-green text-lg mb-4">404</p>
 		<h1 class="font-readex text-lodd-charcoal text-4xl lg:text-6xl font-medium leading-tight mb-6">

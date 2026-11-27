@@ -1,7 +1,7 @@
 <?php get_header(); ?>
 
-<main id="main" class="lodd-container py-12 grow">
-	<div class="max-w-3xl">
+<main id="main" class="container mx-auto py-12 grow">
+	<div>
 		<h1 class="text-4xl font-bold text-lodd-text mb-4"><?php esc_html_e( 'Latest', 'lodd-theme' ); ?></h1>
 		<?php if ( have_posts() ) : ?>
 			<?php while ( have_posts() ) : ?>

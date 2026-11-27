@@ -3,8 +3,8 @@
  *
  * Build: npm run build:css → assets/css/theme.css
  *
- * - Design tokens live ONLY in @theme below (colors, fonts, radii, gutter).
- *   Tailwind exposes them as utilities (bg-lodd-green, px-gutter, rounded-lodd-card…)
+ * - Design tokens live ONLY in @theme below (colors, fonts, radii).
+ *   Tailwind exposes them as utilities (bg-lodd-green, rounded-lodd-card, font-readex…)
  *   and as CSS variables (var(--color-lodd-green)…) for the component layer.
  * - Templates use utilities for layout; design-specific pieces (Figma components,
  *   animations, RTL/Arabic rules) live in the components layer.
@@ -33,12 +33,35 @@
 
 	--radius-lodd-btn: 5px;
 	--radius-lodd-card: 8px;
+}
 
-	/* Figma 1920px frame: 240px side gutter, scaling down to 20px. Utility: px-gutter. */
-	--spacing-gutter: clamp(1.25rem, 12.5vw, 240px);
+/*
+ * Layout width: Tailwind `container` (max-width per breakpoint: 640 / 768 / 1024 / 1280 / 1536px),
+ * used as `container mx-auto` in templates. Extended with responsive side padding so content
+ * never touches the screen edge; --container-pad is also used to align absolutely
+ * positioned elements (hero video button, who-we-are card) with the container edge.
+ */
+@utility container {
+	padding-inline: var(--container-pad);
 }
 
 @layer base {
+	:root {
+		--container-pad: 1rem;
+	}
+
+	@media (width >= 40rem) {
+		:root {
+			--container-pad: 1.5rem;
+		}
+	}
+
+	@media (width >= 64rem) {
+		:root {
+			--container-pad: 2rem;
+		}
+	}
+
 	/* Arabic: Readex Pro covers Arabic glyphs; no tracking on joined script. */
 	:lang(ar) body {
 		font-family: var(--font-readex);

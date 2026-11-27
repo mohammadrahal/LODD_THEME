@@ -7,7 +7,7 @@ Template Name: Sectors Page
 <?php get_header(); ?>
 
 <main id="main" class="bg-lodd-charcoal text-white grow">
-	<div class="lodd-container py-12">
+	<div class="container mx-auto py-12">
 		<h1 class="text-4xl font-bold mb-8"><?php echo esc_html( get_the_title() ); ?></h1>
 		<?php
 		while ( have_posts() ) :

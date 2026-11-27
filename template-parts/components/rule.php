@@ -16,7 +16,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 $lodd_is_dark = isset( $args['variant'] ) && 'dark' === $args['variant'];
 ?>
 <div class="lodd-rule<?php echo $lodd_is_dark ? ' lodd-rule--dark' : ''; ?>" aria-hidden="true">
-	<div class="lodd-container">
+	<div class="container mx-auto">
 		<div class="lodd-rule__inner">
 			<span class="lodd-rule__tick lodd-rule__tick--mid"></span>
 			<span class="lodd-rule__tick lodd-rule__tick--end"></span>

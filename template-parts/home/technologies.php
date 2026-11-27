@@ -12,7 +12,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 ?>
 <section class="lodd-technologies bg-white" aria-labelledby="lodd-tech-heading">
-	<div class="lodd-container">
+	<div class="container mx-auto">
 		<?php
 		lodd_section_head(
 			array(

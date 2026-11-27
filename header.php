@@ -19,7 +19,7 @@ if ( lodd_is_home_page() ) {
 <a class="lodd-skip-link" href="#main"><?php echo esc_html( lodd__( 'Skip to content' ) ); ?></a>
 
 <header class="<?php echo esc_attr( $lodd_header_classes ); ?>">
-	<div class="w-full px-0">
+	<div class="container mx-auto">
 		<div class="lodd-site-header__inner flex flex-wrap items-center w-full">
 		<a class="py-0 lg:me-4" href="<?php echo esc_url( lodd_pll_home_url() ); ?>">
 			<img

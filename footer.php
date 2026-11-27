@@ -13,7 +13,7 @@ $lodd_site_name = get_bloginfo( 'name' ) ? get_bloginfo( 'name' ) : 'LODD Autono
 ?>
 <footer class="lodd-site-footer mt-auto">
 	<div class="lodd-site-footer__panel">
-		<div class="lodd-container">
+		<div class="container mx-auto">
 			<div class="lodd-site-footer__grid">
 				<a class="lodd-site-footer__brand" href="<?php echo esc_url( lodd_pll_home_url() ); ?>">
 					<img
@@ -47,7 +47,7 @@ $lodd_site_name = get_bloginfo( 'name' ) ? get_bloginfo( 'name' ) : 'LODD Autono
 	</div>
 
 	<div class="lodd-site-footer__legal-bar">
-		<div class="lodd-container lodd-site-footer__legal">
+		<div class="container mx-auto lodd-site-footer__legal">
 			<p class="mb-0">
 				&copy; <?php echo esc_html( gmdate( 'Y' ) ); ?>
 				<?php echo esc_html( $lodd_site_name ); ?>.

@@ -3,12 +3,6 @@
  * Tokens come from @theme in src/input.css; simple declarations use @apply.
  */
 
-/* Shared content width: 1440px + Figma gutters */
-.lodd-container {
-	@apply mx-auto box-border w-full px-gutter;
-	max-width: min(100%, calc(1440px + 2 * var(--spacing-gutter)));
-}
-
 /* Figma CTAs — Frame 756/758: 5px radius, 26×13 pad, 16px Readex, 23px gap */
 .lodd-btn-figma {
 	@apply inline-flex items-center justify-center gap-[23px] border-0 px-[26px] py-[13px] rounded-lodd-btn font-readex text-base font-normal leading-[1.4] no-underline whitespace-nowrap;
@@ -39,7 +33,7 @@
 }
 
 .lodd-site-header__inner {
-	@apply max-w-full px-gutter;
+	@apply max-w-full;
 }
 
 .lodd-logo {

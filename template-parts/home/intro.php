@@ -12,7 +12,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 ?>
 <section class="lodd-home-intro bg-white" aria-labelledby="lodd-home-intro-heading">
-	<div class="lodd-container">
+	<div class="container mx-auto">
 		<div class="grid grid-cols-1 gap-4 lg:grid-cols-2 lodd-home-intro__row">
 			<div data-lodd-reveal>
 				<h2 id="lodd-home-intro-heading" class="lodd-intro-title mb-0">

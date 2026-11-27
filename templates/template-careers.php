@@ -6,7 +6,7 @@ Template Name: Careers Page
 
 <?php get_header(); ?>
 
-<main id="main" class="lodd-container py-12 grow">
+<main id="main" class="container mx-auto py-12 grow">
 	<div class="grid grid-cols-1 items-center gap-8 lg:grid-cols-12">
 		<div class="lg:col-span-7">
 			<h1 class="text-4xl font-bold text-lodd-text mb-4"><?php echo esc_html( get_the_title() ); ?></h1>

@@ -12,7 +12,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 ?>
 <section class="lodd-careers" aria-labelledby="lodd-careers-heading">
-	<div class="lodd-container">
+	<div class="container mx-auto">
 		<div class="lodd-careers__stage">
 			<?php lodd_image( $args['image'], '(min-width: 1920px) 1440px, 100vw', array( 'class' => 'lodd-careers__img' ) ); ?>
 			<div class="lodd-careers__card" data-lodd-reveal>

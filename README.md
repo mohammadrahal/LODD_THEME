@@ -128,7 +128,8 @@ scripts/
 
 Everything compiles through **Tailwind CSS v4** into one minified file (`assets/css/theme.css`):
 
-- **Design tokens** (brand colours, fonts, radii, the Figma 240px gutter) are defined once in `@theme` (`src/input.css`). They are available as utilities (`bg-lodd-green`, `px-gutter`, `rounded-lodd-card`, `font-readex`) and as CSS variables (`var(--color-lodd-green)`).
+- **Design tokens** (brand colours, fonts, radii) are defined once in `@theme` (`src/input.css`). They are available as utilities (`bg-lodd-green`, `rounded-lodd-card`, `font-readex`) and as CSS variables (`var(--color-lodd-green)`).
+- **Layout width:** every section uses Tailwind’s `container mx-auto` (max-width steps at 640 / 768 / 1024 / 1280 / 1536px), extended with responsive side padding (16 / 24 / 32px) so content never touches the screen edge.
 - **Templates** use utilities for layout (grid, flex, spacing, positioning).
 - **Components layer** (`src/css/`, imported with `layer(components)`): reusable Figma components. Simple rules use `@apply`. Plain CSS is kept for things utilities express poorly: keyframe animations, state selectors (`.is-active`, `.is-revealed`), `:lang(ar)` and RTL rules, `prefers-reduced-motion`, and fluid `clamp()` values taken from Figma.
 

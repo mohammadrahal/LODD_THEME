@@ -6,11 +6,6 @@
 	overflow-x: clip;
 }
 
-/* Figma content width: 1440px + 240px gutters each side */
-.lodd-home .lodd-container {
-	max-width: min(100%, calc(1440px + 2 * var(--spacing-gutter)));
-	padding-inline: var(--spacing-gutter);
-}
 
 /* ---------- Shared section head (title start half, lead end half) ---------- */
 .lodd-section-head {
@@ -105,8 +100,8 @@
 
 .lodd-hero__video-toggle {
 	position: absolute;
-	inset-inline-end: var(--spacing-gutter);
-	bottom: clamp(1.5rem, 6vh, 65px);
+	inset-inline-end: var(--container-pad);
+	bottom: 0;
 	z-index: 2;
 	width: 51px;
 	height: 51px;
@@ -194,12 +189,12 @@
 .lodd-who-we-are__card {
 	position: absolute;
 	top: 57.96%;
-	inset-inline-start: var(--spacing-gutter);
+	inset-inline-start: var(--container-pad);
 	display: flex;
 	flex-direction: column;
 	align-items: flex-start;
 	gap: 24px;
-	width: min(708px, calc(100% - 2 * var(--spacing-gutter)));
+	width: min(708px, calc(100% - 2 * var(--container-pad)));
 	min-height: 377px;
 	padding: 60px;
 	background: var(--color-lodd-green);
@@ -307,7 +302,7 @@
 	pointer-events: none;
 }
 
-.lodd-solutions .lodd-container {
+.lodd-solutions .container {
 	position: relative;
 	z-index: 1;
 }
@@ -377,7 +372,8 @@
 .lodd-safety__art {
 	position: absolute;
 	top: 0;
-	inset-inline-start: calc(var(--spacing-gutter) - 690px);
+	/* Fingerprint art starts ~690px before the content edge (Figma). */
+	inset-inline-start: calc(max(var(--container-pad), (100% - 1440px) / 2) - 690px);
 	width: 1298px;
 	height: 100%;
 	background: url("../../assets/images/home/safety-fingerprint.png") center / cover no-repeat;
@@ -644,8 +640,9 @@
 .lodd-sectors__track {
 	display: flex;
 	gap: 19px;
-	margin-inline-end: calc(-1 * var(--spacing-gutter));
-	padding-inline-end: var(--spacing-gutter);
+	/* Bleed the slider past the container to the viewport edge. */
+	margin-inline-end: calc((100% - 100vw) / 2);
+	padding-inline-end: calc((100vw - 100%) / 2);
 	overflow-x: auto;
 	scroll-snap-type: x mandatory;
 	scrollbar-width: none;

@@ -178,8 +178,7 @@ Typography uses `clamp()` between mobile and desktop sizes.
 |---|---|---|
 | **Cursor** (with the Figma MCP server, `.cursor/mcp.json`) | Reading the Figma file (node `4739:1649`): spacing, colours, typography and asset exports. Initial section markup and CSS. | Pulled design context per section through MCP, then reviewed and adjusted the output by hand against the prototype. |
 | **Claude Code** | Review against the assessment brief and a refactor pass: moving sections into `template-parts`, separating data from markup, nav menus, customizer, converting CSS to logical properties for RTL, the RTL-aware slider, scroll reveal, hero autoplay, the `.po/.mo` translation pipeline, and this README. | Worked from a gap analysis of the brief against the code. Each change was verified by rendering `/` and `/ar/` and linting the PHP. |
-
-> ✏️ **Edit before sending:** say how the Arabic copy was produced and reviewed (for example, "written/reviewed by me as a native speaker" or "AI-drafted, then edited by me"), and add any other AI tools you used (ChatGPT, Copilot, …).
+| **ChatGPT** | Proofreading the Arabic translation | I wrote the Arabic copy myself, then used ChatGPT to check it for typos and spelling mistakes before entering it in the CMS. |
 
 All AI output was reviewed and edited where needed.
 

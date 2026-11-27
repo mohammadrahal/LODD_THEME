@@ -1,0 +1,1067 @@
+/**
+ * Home — Figma V2 (frame 4739:1649, 1920px wide, 240px gutters).
+ */
+
+.lodd-home-main {
+	overflow-x: clip;
+}
+
+/* Figma content width: 1440px + 240px gutters each side */
+.lodd-home .lodd-container {
+	max-width: min(100%, calc(1440px + 2 * var(--lodd-gutter-x)));
+	padding-inline: var(--lodd-gutter-x);
+}
+
+/* ---------- Shared section head (title start half, lead end half) ---------- */
+.lodd-section-head {
+	margin-bottom: clamp(2.5rem, 5.5vw, 6.5rem);
+}
+
+.lodd-section-title {
+	font-family: "Readex Pro", var(--lodd-font-sans);
+	font-size: clamp(2.5rem, 3.34vw, 4rem);
+	font-weight: 500;
+	line-height: 1;
+	letter-spacing: -0.04em;
+	color: var(--lodd-charcoal);
+}
+
+.lodd-section-lead {
+	font-family: "Readex Pro", var(--lodd-font-sans);
+	font-size: clamp(1.0625rem, 1.05vw, 1.25rem);
+	font-weight: 300;
+	line-height: 1.45;
+	color: rgba(67, 82, 90, 0.75);
+	max-width: 694px;
+}
+
+.lodd-section-lead p {
+	margin-bottom: 1.45em;
+}
+
+.lodd-section-lead p:last-child {
+	margin-bottom: 0;
+}
+
+.lodd-section-head--dark .lodd-section-title {
+	color: #fff;
+}
+
+.lodd-section-head--dark .lodd-section-lead {
+	color: rgba(255, 255, 255, 0.75);
+	max-width: 608px;
+}
+
+/* ---------- Hero ---------- */
+.lodd-home .lodd-site-header--overlay {
+	position: absolute;
+	inset: 0 0 auto;
+	z-index: 1040;
+	background: transparent;
+}
+
+.lodd-hero {
+	min-height: 100vh;
+	min-height: 100dvh;
+	padding-top: 6rem;
+	padding-bottom: clamp(3rem, 7.4vh, 80px);
+}
+
+.lodd-hero__media {
+	position: absolute;
+	inset: 0;
+	z-index: 0;
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+}
+
+.lodd-hero__video {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+.lodd-hero__overlay {
+	position: absolute;
+	inset: 0;
+	background: rgba(0, 0, 0, 0.54);
+}
+
+.lodd-hero__container {
+	z-index: 1;
+}
+
+.lodd-hero__title {
+	font-family: "Readex Pro", var(--lodd-font-sans);
+	color: #ffffff;
+	font-size: clamp(2.75rem, 5vw, 6rem);
+	font-weight: 400;
+	line-height: 1.25;
+	letter-spacing: -0.03em;
+	text-transform: capitalize;
+	max-width: 938px;
+}
+
+.lodd-hero__video-toggle {
+	position: absolute;
+	inset-inline-end: var(--lodd-gutter-x);
+	bottom: clamp(1.5rem, 6vh, 65px);
+	z-index: 2;
+	width: 51px;
+	height: 51px;
+	padding: 0;
+	border: 0;
+	background: transparent;
+	color: #fff;
+}
+
+.lodd-hero__toggle-play {
+	display: none;
+}
+
+.lodd-hero__video-toggle.is-paused .lodd-hero__toggle-pause {
+	display: none;
+}
+
+.lodd-hero__video-toggle.is-paused .lodd-hero__toggle-play {
+	display: block;
+}
+
+/* ---------- Intro ---------- */
+.lodd-home-intro {
+	padding-top: clamp(3.5rem, 5.75vw, 110px);
+}
+
+.lodd-home-intro__row {
+	margin-bottom: clamp(3rem, 4.5vw, 87px);
+}
+
+.lodd-intro-title {
+	font-family: "Readex Pro", var(--lodd-font-sans);
+	font-size: clamp(2.25rem, 3.34vw, 4rem);
+	font-weight: 400;
+	line-height: 1.125;
+	letter-spacing: -0.03em;
+	color: var(--lodd-charcoal);
+	max-width: 632px;
+}
+
+.lodd-intro-lead {
+	margin-top: clamp(1.5rem, 1.75vw, 2.1rem);
+	font-family: "Readex Pro", var(--lodd-font-sans);
+	font-size: clamp(1.125rem, 1.25vw, 1.5rem);
+	font-weight: 300;
+	line-height: 1.44;
+	color: var(--lodd-charcoal);
+	max-width: 710px;
+}
+
+.lodd-intro-body {
+	font-family: "Readex Pro", var(--lodd-font-sans);
+	font-size: 1rem;
+	line-height: 1.48;
+	color: rgba(67, 82, 90, 0.75);
+	max-width: 586px;
+	margin-inline-start: auto;
+	padding-top: 0.5rem;
+}
+
+.lodd-intro-body p {
+	margin-bottom: 1.48em;
+}
+
+/* ---------- Who we are ---------- */
+.lodd-who-we-are {
+	aspect-ratio: 1920 / 1049;
+	min-height: 36rem;
+}
+
+.lodd-who-we-are__img {
+	object-fit: cover;
+	object-position: center;
+	z-index: 0;
+}
+
+.lodd-who-we-are__wrap {
+	position: absolute;
+	inset: 0;
+	z-index: 1;
+	margin: 0 auto;
+	pointer-events: none;
+}
+
+.lodd-who-we-are__card {
+	position: absolute;
+	top: 57.96%;
+	inset-inline-start: var(--lodd-gutter-x);
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 24px;
+	width: min(708px, calc(100% - 2 * var(--lodd-gutter-x)));
+	min-height: 377px;
+	padding: 60px;
+	background: var(--lodd-brand);
+	border-radius: var(--lodd-radius-card);
+	color: #fff;
+	pointer-events: auto;
+}
+
+.lodd-who-we-are__body {
+	display: flex;
+	flex-direction: column;
+	flex: 1;
+}
+
+.lodd-who-we-are__eyebrow {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	font-family: "Readex Pro", var(--lodd-font-sans);
+	font-size: 14px;
+	line-height: 1;
+	letter-spacing: 0.02em;
+	text-transform: uppercase;
+}
+
+.lodd-who-we-are__title {
+	margin-top: 16px;
+	font-family: "Readex Pro", var(--lodd-font-sans);
+	font-size: clamp(2.25rem, 2.92vw, 3.5rem);
+	font-weight: 400;
+	line-height: 1.1;
+	letter-spacing: -0.03em;
+	color: #fff;
+}
+
+.lodd-who-we-are__text {
+	margin-top: 24px;
+	font-family: "Readex Pro", var(--lodd-font-sans);
+	font-size: clamp(1rem, 0.94vw, 1.125rem);
+	line-height: 1.4;
+	color: rgba(255, 255, 255, 0.75);
+}
+
+.lodd-eyebrow-mark__diamond {
+	display: inline-block;
+	width: 7px;
+	height: 7px;
+	background: #fff;
+	transform: rotate(45deg);
+	border-radius: 2px;
+}
+
+@media (max-width: 1399.98px) {
+	.lodd-who-we-are__card {
+		top: auto;
+		bottom: clamp(1.5rem, 4vw, 3rem);
+		padding: clamp(1.5rem, 3.2vw, 60px);
+		min-height: 0;
+	}
+}
+
+@media (max-width: 767.98px) {
+	.lodd-who-we-are {
+		aspect-ratio: auto;
+		min-height: 0;
+		padding-top: 18rem;
+		padding-bottom: 1.5rem;
+	}
+
+	.lodd-who-we-are__wrap {
+		position: relative;
+	}
+
+	.lodd-who-we-are__card {
+		position: relative;
+		bottom: auto;
+		inset-inline-start: 0;
+		width: 100%;
+	}
+}
+
+/* ---------- Full-bleed bands ---------- */
+.lodd-band {
+	position: relative;
+	background-color: var(--lodd-band-bg);
+	overflow: hidden;
+}
+
+/* ---------- Solutions ---------- */
+.lodd-solutions {
+	padding-top: clamp(4rem, 9.4vw, 181px);
+	padding-bottom: clamp(3rem, 5.5vw, 105px);
+}
+
+.lodd-solutions__art {
+	position: absolute;
+	top: 0;
+	inset-inline-start: calc(50% - 582px);
+	width: 1109px;
+	height: 632px;
+	max-width: none;
+	background: url("../images/home/solutions-drone.png") center / cover no-repeat;
+	opacity: 0.1;
+	mix-blend-mode: luminosity;
+	pointer-events: none;
+}
+
+.lodd-solutions .lodd-container {
+	position: relative;
+	z-index: 1;
+}
+
+.lodd-solutions__cards {
+	margin-bottom: clamp(2rem, 3.4vw, 66px);
+}
+
+.lodd-solution-card {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 25px;
+	min-height: 423px;
+	padding: clamp(1.75rem, 3.13vw, 60px);
+	background: var(--lodd-brand);
+	border-radius: var(--lodd-radius-card);
+	color: #fff;
+}
+
+.lodd-solution-card__iconbox {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 70px;
+	height: 70px;
+	flex-shrink: 0;
+	border: 1px solid #fff;
+	border-radius: var(--lodd-radius-card);
+}
+
+.lodd-solution-card__body {
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+	flex: 1;
+}
+
+.lodd-solution-card__title {
+	margin: 0;
+	font-family: "Readex Pro", var(--lodd-font-sans);
+	font-size: 2rem;
+	font-weight: 500;
+	line-height: 1;
+	letter-spacing: -0.04em;
+	color: #fff;
+}
+
+.lodd-solution-card__text {
+	margin: 0;
+	font-family: "Readex Pro", var(--lodd-font-sans);
+	font-size: 1rem;
+	line-height: 1.4;
+	color: rgba(255, 255, 255, 0.75);
+	max-width: 590px;
+}
+
+/* ---------- Safety & Privacy ---------- */
+.lodd-safety {
+	display: flex;
+	align-items: center;
+	min-height: 301px;
+	padding: 50px 0;
+	background-color: var(--lodd-brand);
+}
+
+.lodd-safety__art {
+	position: absolute;
+	top: 0;
+	inset-inline-start: calc(var(--lodd-gutter-x) - 690px);
+	width: 1298px;
+	height: 100%;
+	background: url("../images/home/safety-fingerprint.png") center / cover no-repeat;
+	mix-blend-mode: screen;
+	pointer-events: none;
+}
+
+
+
+.lodd-safety__title {
+	padding-inline-start: clamp(0px, 6.35vw, 122px);
+	font-family: "Readex Pro", var(--lodd-font-sans);
+	font-size: clamp(2.25rem, 2.5vw, 3rem);
+	font-weight: 400;
+	line-height: 1;
+	letter-spacing: -0.04em;
+	color: #fff;
+}
+
+.lodd-safety__copy {
+	max-width: 694px;
+	font-family: "Readex Pro", var(--lodd-font-sans);
+	font-size: 1rem;
+	line-height: 1.5;
+	color: #fff;
+}
+
+.lodd-safety__copy p {
+	margin-bottom: 1.5em;
+}
+
+/* ---------- Technologies (accordion) ---------- */
+.lodd-technologies {
+	padding-top: clamp(2.5rem, 3.3vw, 64px);
+}
+
+.lodd-technologies .lodd-section-head {
+	margin-bottom: clamp(2rem, 3.6vw, 69px);
+}
+
+.lodd-tech {
+	display: flex;
+	height: 561px;
+	margin-bottom: clamp(2.5rem, 4.2vw, 80px);
+}
+
+.lodd-tech__panel {
+	display: flex;
+	flex: 0 0 114px;
+	min-width: 0;
+	background: rgba(67, 82, 90, 0.07);
+	transition: flex-basis 0.35s ease;
+}
+
+.lodd-tech__panel + .lodd-tech__panel:not(.is-active) {
+	border-inline-start: 1px dashed rgba(67, 82, 90, 0.24);
+}
+
+.lodd-tech__panel.is-active + .lodd-tech__panel {
+	border-inline-start: 0;
+}
+
+.lodd-tech__panel:first-child {
+	border-start-start-radius: var(--lodd-radius-card);
+	border-end-start-radius: var(--lodd-radius-card);
+}
+
+.lodd-tech__panel:last-child {
+	border-start-end-radius: var(--lodd-radius-card);
+	border-end-end-radius: var(--lodd-radius-card);
+}
+
+.lodd-tech__panel.is-active {
+	flex: 1 1 auto;
+	background: var(--lodd-brand);
+	border-radius: var(--lodd-radius-card);
+}
+
+.lodd-tech__rail {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	flex: 0 0 104px;
+	width: 104px;
+	height: 100%;
+	padding: 25px 0 27px;
+	border: 0;
+	background: transparent;
+	color: rgba(67, 82, 90, 0.75);
+	cursor: pointer;
+}
+
+.lodd-tech__panel:not(.is-active) .lodd-tech__rail {
+	flex-basis: 100%;
+	width: 100%;
+}
+
+.lodd-tech__panel.is-active .lodd-tech__rail {
+	color: #fff;
+	cursor: default;
+	border-inline-end: 1px dashed rgba(255, 255, 255, 0.35);
+}
+
+.lodd-tech__toggle {
+	display: block;
+	width: 40px;
+	height: 40px;
+}
+
+.lodd-tech__toggle img {
+	display: block;
+}
+
+.lodd-tech__toggle-open,
+.lodd-tech__panel.is-active .lodd-tech__toggle-closed {
+	display: none !important;
+}
+
+.lodd-tech__panel.is-active .lodd-tech__toggle-open {
+	display: block !important;
+}
+
+.lodd-tech__label {
+	margin-top: auto;
+	margin-bottom: 24px;
+	writing-mode: vertical-rl;
+	transform: rotate(180deg);
+	font-family: "Readex Pro", var(--lodd-font-sans);
+	font-size: 20px;
+	font-weight: 500;
+	line-height: 1.08;
+	white-space: nowrap;
+}
+
+.lodd-tech__iconbox {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 70px;
+	height: 70px;
+	flex-shrink: 0;
+	background: var(--lodd-charcoal);
+	border-radius: var(--lodd-radius-card);
+}
+
+.lodd-tech__panel.is-active .lodd-tech__iconbox {
+	background: var(--lodd-brand);
+	border: 1px solid #fff;
+}
+
+.lodd-tech__content {
+	display: flex;
+	align-items: flex-start;
+	gap: 28px;
+	flex: 1;
+	min-width: 0;
+	padding-block: 28px 27px;
+	padding-inline: 20px clamp(1.5rem, 3.2vw, 61px);
+}
+
+.lodd-tech__content[hidden] {
+	display: none;
+}
+
+.lodd-tech__img {
+	flex: 0 1 588px;
+	width: 588px;
+	min-width: 0;
+	height: 506px;
+	object-fit: cover;
+	border-radius: var(--lodd-radius-card);
+}
+
+.lodd-tech__copy {
+	flex: 0 1 306px;
+	min-width: 220px;
+	color: #fff;
+}
+
+.lodd-tech__title {
+	margin-bottom: 23px;
+	font-family: "Readex Pro", var(--lodd-font-sans);
+	font-size: clamp(2rem, 2.5vw, 3rem);
+	font-weight: 400;
+	line-height: 1;
+	color: #fff;
+}
+
+.lodd-tech__text {
+	font-family: "Readex Pro", var(--lodd-font-sans);
+	font-size: 1rem;
+	line-height: 1.4;
+	color: #fff;
+}
+
+@media (max-width: 991.98px) {
+	.lodd-tech {
+		flex-direction: column;
+		height: auto;
+		gap: 0.5rem;
+	}
+
+	.lodd-tech__panel,
+	.lodd-tech__panel.is-active {
+		flex: none;
+		flex-direction: column;
+		border: 0 !important;
+		border-radius: var(--lodd-radius-card) !important;
+	}
+
+	.lodd-tech__rail,
+	.lodd-tech__panel:not(.is-active) .lodd-tech__rail {
+		flex: none;
+		flex-direction: row;
+		width: 100%;
+		height: auto;
+		padding: 1rem;
+		gap: 1rem;
+		border-inline-end: 0 !important;
+	}
+
+	.lodd-tech__label {
+		order: 2;
+		margin: 0;
+		margin-inline-end: auto;
+		writing-mode: horizontal-tb;
+		transform: none;
+		white-space: normal;
+		text-align: start;
+	}
+
+	.lodd-tech__toggle {
+		order: 3;
+	}
+
+	.lodd-tech__iconbox {
+		order: 1;
+	}
+
+	.lodd-tech__content {
+		flex-direction: column;
+		padding: 0 1rem 1.5rem;
+	}
+
+	.lodd-tech__img {
+		width: 100%;
+		height: auto;
+		aspect-ratio: 588 / 506;
+		flex: none;
+	}
+}
+
+/* ---------- Sectors ---------- */
+.lodd-sectors {
+	padding-top: clamp(3.5rem, 6.45vw, 124px);
+	padding-bottom: clamp(3.5rem, 6.35vw, 122px);
+}
+
+.lodd-sectors .lodd-section-head {
+	margin-bottom: clamp(2rem, 5vw, 93px);
+}
+
+.lodd-sectors__track {
+	display: flex;
+	gap: 19px;
+	margin-inline-end: calc(-1 * var(--lodd-gutter-x));
+	padding-inline-end: var(--lodd-gutter-x);
+	overflow-x: auto;
+	scroll-snap-type: x mandatory;
+	scrollbar-width: none;
+}
+
+.lodd-sectors__track::-webkit-scrollbar {
+	display: none;
+}
+
+.lodd-sector-card {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	flex: 0 0 min(467px, 82vw);
+	min-height: 594px;
+	padding: 23px 21px 70px;
+	background: #fff;
+	border-radius: var(--lodd-radius-card);
+	scroll-snap-align: start;
+}
+
+.lodd-sector-card__media {
+	margin-bottom: 24px;
+	border: 1px solid #c9c9c9;
+	border-radius: var(--lodd-radius-card);
+	overflow: hidden;
+}
+
+.lodd-sector-card__img {
+	display: block;
+	width: 100%;
+	aspect-ratio: 425 / 280;
+	object-fit: cover;
+}
+
+.lodd-sector-card__title {
+	margin-bottom: 20px;
+	font-family: "Readex Pro", var(--lodd-font-sans);
+	font-size: clamp(1.5rem, 1.67vw, 2rem);
+	font-weight: 500;
+	line-height: 1;
+	letter-spacing: -0.04em;
+	color: var(--lodd-charcoal);
+}
+
+.lodd-sector-card__text {
+	max-width: 367px;
+	font-family: "Readex Pro", var(--lodd-font-sans);
+	font-size: 1rem;
+	line-height: 1.25;
+	color: rgba(67, 82, 90, 0.75);
+}
+
+.lodd-sector-card__more {
+	position: absolute;
+	inset-inline-end: 21px;
+	bottom: 22px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 45px;
+	height: 45px;
+	border: 1px solid rgba(67, 82, 90, 0.33);
+	border-radius: 50%;
+	transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.lodd-sector-card__more:hover,
+.lodd-sector-card__more:focus-visible {
+	background: rgba(0, 173, 124, 0.1);
+	border-color: var(--lodd-brand);
+}
+
+.lodd-sectors__footer {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 1rem;
+	margin-top: 49px;
+}
+
+.lodd-sectors__nav {
+	display: flex;
+	align-items: center;
+	height: 41px;
+	padding: 0 8px;
+	background: #fff;
+	border-radius: 9px;
+}
+
+.lodd-sectors__nav-btn {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 32px;
+	height: 32px;
+	padding: 0;
+	border: 0;
+	background: transparent;
+}
+
+/* ---------- News CTA ---------- */
+.lodd-news-cta {
+	display: flex;
+	align-items: center;
+	min-height: 144px;
+	padding: 1.5rem 0;
+	background: rgba(67, 82, 90, 0.1);
+}
+
+.lodd-news-cta__inner {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: center;
+	gap: 1rem 23px;
+	text-align: center;
+}
+
+.lodd-news-cta__title {
+	font-family: "Readex Pro", var(--lodd-font-sans);
+	font-size: clamp(1.5rem, 1.67vw, 2rem);
+	font-weight: 500;
+	line-height: 1;
+	letter-spacing: -0.03em;
+	color: var(--lodd-charcoal);
+}
+
+.lodd-news-cta + .lodd-rule {
+	margin-top: 80px;
+}
+
+/* ---------- Careers ---------- */
+.lodd-careers {
+	padding-top: clamp(2rem, 3.65vw, 70px);
+}
+
+.lodd-careers__stage {
+	position: relative;
+	min-height: clamp(520px, 40.4vw, 775px);
+	border-radius: var(--lodd-radius-card);
+	overflow: hidden;
+	margin-bottom: clamp(2.5rem, 3.85vw, 74px);
+}
+
+.lodd-careers__stage::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	background: rgba(0, 0, 0, 0.2);
+	pointer-events: none;
+}
+
+.lodd-careers__img {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	transform: scaleX(-1);
+}
+
+.lodd-careers__card {
+	position: absolute;
+	inset-inline-start: 48px;
+	bottom: 38px;
+	z-index: 1;
+	width: min(662px, calc(100% - 96px));
+	min-height: 377px;
+	padding: 37px 45px;
+	background: rgba(255, 255, 255, 0.21);
+	backdrop-filter: blur(17px);
+	-webkit-backdrop-filter: blur(17px);
+	border-radius: var(--lodd-radius-card);
+	color: #fff;
+}
+
+.lodd-careers__title {
+	margin-bottom: 22px;
+	font-family: "Readex Pro", var(--lodd-font-sans);
+	font-size: clamp(2.5rem, 3.34vw, 4rem);
+	font-weight: 500;
+	line-height: 1;
+	letter-spacing: -0.04em;
+	color: #fff;
+}
+
+.lodd-careers__text {
+	margin-bottom: 34px;
+	font-family: "Readex Pro", var(--lodd-font-sans);
+	font-size: 1rem;
+	line-height: 1.4;
+}
+
+.lodd-careers__text p {
+	margin-bottom: 1.4em;
+}
+
+.lodd-careers__text a {
+	color: #fff;
+	text-decoration: underline;
+}
+
+@media (max-width: 767.98px) {
+	.lodd-careers__stage {
+		display: flex;
+		align-items: flex-end;
+		padding: 12rem 1rem 1rem;
+	}
+
+	.lodd-careers__card {
+		position: relative;
+		inset-inline-start: auto;
+		bottom: auto;
+		width: 100%;
+		min-height: 0;
+		padding: 1.5rem;
+	}
+}
+
+/* ---------- Interactions ---------- */
+.lodd-hero__title {
+	animation: lodd-rise 1s cubic-bezier(0.2, 0.7, 0.2, 1) 0.2s both;
+}
+
+.lodd-hero__toggle-accent {
+	transform-box: fill-box;
+	transform-origin: center;
+}
+
+.lodd-hero__video-toggle:not(.is-paused) .lodd-hero__toggle-accent {
+	animation: lodd-spin 3s linear infinite;
+}
+
+.lodd-solution-card,
+.lodd-sector-card {
+	transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.lodd-solution-card:hover {
+	transform: translateY(-6px);
+	box-shadow: 0 18px 40px rgba(0, 0, 0, 0.18);
+}
+
+.lodd-sector-card:hover {
+	transform: translateY(-6px);
+	box-shadow: 0 18px 40px rgba(0, 0, 0, 0.25);
+}
+
+.lodd-sector-card__img {
+	transition: transform 0.6s ease;
+}
+
+.lodd-sector-card:hover .lodd-sector-card__img {
+	transform: scale(1.05);
+}
+
+.lodd-tech__panel:not(.is-active) .lodd-tech__rail:hover {
+	background: rgba(0, 173, 124, 0.08);
+}
+
+.lodd-tech__panel.is-active .lodd-tech__img {
+	animation: lodd-fade 0.5s ease both;
+}
+
+.lodd-tech__panel.is-active .lodd-tech__copy {
+	animation: lodd-rise 0.6s cubic-bezier(0.2, 0.7, 0.2, 1) 0.1s both;
+}
+
+/* Sectors slider */
+.lodd-sectors__track {
+	cursor: grab;
+	padding-block: 8px;
+}
+
+.lodd-sectors__track.is-dragging {
+	cursor: grabbing;
+	scroll-snap-type: none;
+	user-select: none;
+}
+
+.lodd-sectors__track.is-dragging .lodd-sector-card {
+	pointer-events: none;
+}
+
+.lodd-sectors__nav-btn {
+	border-radius: 6px;
+	cursor: pointer;
+	transition: opacity 0.2s ease, background-color 0.2s ease;
+}
+
+.lodd-sectors__nav-btn:hover:not(:disabled) {
+	background: rgba(0, 173, 124, 0.12);
+}
+
+.lodd-sectors__nav-btn:disabled {
+	opacity: 0.3;
+	cursor: default;
+}
+
+/* Scroll reveal (only when JS is running — see lodd_js_detection()) */
+.lodd-js [data-lodd-reveal] {
+	opacity: 0;
+	translate: 0 32px;
+	transition:
+		opacity 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) var(--lodd-reveal-delay, 0ms),
+		translate 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) var(--lodd-reveal-delay, 0ms);
+}
+
+.lodd-js [data-lodd-reveal].is-revealed {
+	opacity: 1;
+	translate: none;
+}
+
+@keyframes lodd-rise {
+	from {
+		opacity: 0;
+		translate: 0 24px;
+	}
+	to {
+		opacity: 1;
+		translate: none;
+	}
+}
+
+@keyframes lodd-fade {
+	from {
+		opacity: 0;
+	}
+	to {
+		opacity: 1;
+	}
+}
+
+@keyframes lodd-spin {
+	from {
+		transform: rotate(-90deg);
+	}
+	to {
+		transform: rotate(270deg);
+	}
+}
+
+/* ---------- RTL (Arabic) ----------
+ * Layout mirrors automatically via logical properties above; only direction-specific art remains here.
+ */
+[dir="rtl"] .lodd-btn-figma__arrow,
+[dir="rtl"] .lodd-sectors__nav-btn img {
+	transform: scaleX(-1);
+}
+
+[dir="rtl"] .lodd-safety__art,
+[dir="rtl"] .lodd-solutions__art {
+	transform: scaleX(-1);
+}
+
+/* Arabic script: no negative tracking (breaks letter joins), no case transforms, roomier leading. */
+:lang(ar) .lodd-hero__title,
+:lang(ar) .lodd-section-title,
+:lang(ar) .lodd-intro-title,
+:lang(ar) .lodd-who-we-are__title,
+:lang(ar) .lodd-who-we-are__eyebrow,
+:lang(ar) .lodd-solution-card__title,
+:lang(ar) .lodd-safety__title,
+:lang(ar) .lodd-tech__title,
+:lang(ar) .lodd-sector-card__title,
+:lang(ar) .lodd-news-cta__title,
+:lang(ar) .lodd-careers__title {
+	letter-spacing: 0;
+	text-transform: none;
+}
+
+:lang(ar) .lodd-hero__title,
+:lang(ar) .lodd-intro-title,
+:lang(ar) .lodd-section-title,
+:lang(ar) .lodd-solution-card__title,
+:lang(ar) .lodd-sector-card__title,
+:lang(ar) .lodd-careers__title {
+	line-height: 1.3;
+}
+
+:lang(ar) .lodd-tech__label {
+	line-height: 1.4;
+}
+
+/* ---------- Reduced motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+	.lodd-hero__video,
+	.lodd-hero__video-toggle {
+		display: none;
+	}
+
+	.lodd-hero__title,
+	.lodd-tech__panel.is-active .lodd-tech__img,
+	.lodd-tech__panel.is-active .lodd-tech__copy,
+	.lodd-hero__toggle-accent {
+		animation: none;
+	}
+
+	.lodd-tech__panel,
+	.lodd-solution-card,
+	.lodd-sector-card,
+	.lodd-sector-card__img {
+		transition: none;
+	}
+
+	.lodd-solution-card:hover,
+	.lodd-sector-card:hover,
+	.lodd-sector-card:hover .lodd-sector-card__img {
+		transform: none;
+	}
+
+	.lodd-js [data-lodd-reveal] {
+		opacity: 1;
+		translate: none;
+		transition: none;
+	}
+}

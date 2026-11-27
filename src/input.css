@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@source "../**/*.php";
+@source "../assets/js/**/*.js";
+
+@theme {
+	--color-lodd-green: #00ad7c;
+	--color-lodd-green-dark: #009668;
+	--color-lodd-charcoal: #43525a;
+	--color-lodd-band: #43535b;
+	--color-lodd-muted: #666666;
+	--color-lodd-grey-50: #f2f4f5;
+	--color-lodd-border: #e5e7eb;
+	--color-lodd-text: #1a1a1a;
+
+	--font-sans: "Montserrat", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+	--font-readex: "Readex Pro", "Montserrat", system-ui, sans-serif;
+
+	--radius-lodd-btn: 5px;
+	--radius-lodd-card: 8px;
+}

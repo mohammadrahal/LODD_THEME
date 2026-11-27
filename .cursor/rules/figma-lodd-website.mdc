@@ -1,0 +1,43 @@
+---
+description: LODD Website — Figma source of truth and theme implementation map
+alwaysApply: true
+---
+
+# Figma → Lodd theme
+
+## Design file
+
+- **File:** [Website (Copy)](https://www.figma.com/design/qFb8fzk2q9Nm60V1hiWZDM/Website--Copy-)
+- **File key:** `qFb8fzk2q9Nm60V1hiWZDM`
+- **Home / main frame node:** `4739:1649` (frame **V2**, URL `node-id=4739-1649`)
+- **Hero frame (reference):** `4739:1648`
+
+When Figma MCP is connected, `create_session` on this file key, then read the home frame first (`4739:1649`), list child sections top-to-bottom, then implement markup in `template-parts/home/<section>.php`, data/ACF fallbacks in `inc/home.php`, and styles in `assets/css/lodd-home.css` (enqueued in `inc/enqueue.php`).
+
+## Brand tokens (from MCP design context on `4739:1649`)
+
+- Primary green: `#00AD7C` (`--lodd-brand`, cards, Safety band, buttons)
+- Dark bands (Solutions `4739:1654`, Sectors `4739:1710`): **`#43535B`** (`--lodd-band-bg`)
+- Hero overlay: `rgba(0, 0, 0, 0.54)`
+- Type: **Readex Pro** on home body/headings (Figma); Montserrat for global/nav where not overridden
+- Radius: cards/bands **8px** (`--lodd-radius-card`); buttons **5px** (`--lodd-radius-btn`) in Figma
+
+## Section → code map (expected home page)
+
+1. Header + Hero — `template-parts/home/hero.php`, transparent header on home
+2. Intro — white two-column
+3. Who we are — full-bleed image + green card
+4. Solutions — dark band, **two** green cards
+5. Safety & Privacy — full-width green band
+6. Our technologies — Command & Control + tabs
+7. Sectors — four cards on dark
+8. Careers — image + overlay card
+9. Footer — `footer.php`
+
+Do not paste full SVG exports with embedded base64 into chat. Prefer MCP, `tools/figma-fetch.mjs`, or section PNG exports.
+
+## After Figma sync
+
+- Match spacing/typography from Figma inspect values, not guesses.
+- Keep section markup in `template-parts/home/`, data in `inc/home.php`, home-only CSS in `assets/css/lodd-home.css`. Use logical CSS properties (inline-start/end) so RTL mirrors automatically.
+- Assets are versioned by file mtime (`lodd_asset_version()`); no manual cache busting needed.

@@ -1,0 +1,383 @@
+/**
+ * LODD global tokens and site chrome (header, footer, shared components).
+ */
+
+:root {
+	/* Figma brand green — single source for the whole site */
+	--lodd-brand: #00ad7c;
+	--lodd-accent: var(--lodd-brand);
+	--lodd-green: var(--lodd-brand);
+	--lodd-green-dark: #009668;
+	--lodd-charcoal: #43525a;
+	/* Figma dark bands (Solutions, Sectors) */
+	--lodd-band-bg: #43535b;
+	--lodd-white: #ffffff;
+	--lodd-grey-50: #f2f4f5;
+	--lodd-text: #1a1a1a;
+	--lodd-text-muted: #666666;
+	--lodd-border: #e5e7eb;
+
+	--lodd-font-sans: "Montserrat", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+	--lodd-radius-btn: 5px;
+	--lodd-radius-card: 8px;
+	/* Figma 1920 frame: 240px side margin — logo + hero headline share this edge */
+	--lodd-gutter-x: clamp(1.25rem, 12.5vw, 240px);
+}
+
+/* Shared content width: 1440px + Figma gutters */
+.lodd-container {
+	width: 100%;
+	max-width: min(100%, calc(1440px + 2 * var(--lodd-gutter-x)));
+	margin-inline: auto;
+	padding-inline: var(--lodd-gutter-x);
+	box-sizing: border-box;
+}
+
+/* Figma CTAs — Frame 756/758: 5px radius, 26×13 pad, 16px Readex, 23px gap */
+.lodd-btn-figma {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 23px;
+	padding: 13px 26px;
+	border: 0;
+	border-radius: var(--lodd-radius-btn);
+	font-family: "Readex Pro", var(--lodd-font-sans);
+	font-size: 1rem;
+	font-weight: 400;
+	line-height: 1.4;
+	text-decoration: none;
+	white-space: nowrap;
+	transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.lodd-btn-figma__arrow {
+	display: block;
+	width: 20px;
+	height: 20px;
+	flex-shrink: 0;
+}
+
+.lodd-btn-figma--green {
+	background-color: var(--lodd-brand);
+	color: #ffffff;
+}
+
+.lodd-btn-figma--green:hover,
+.lodd-btn-figma--green:focus-visible {
+	background-color: var(--lodd-green-dark);
+	color: #ffffff;
+}
+
+.lodd-btn-figma--white {
+	background-color: #ffffff;
+	color: #43525a;
+}
+
+.lodd-btn-figma--white:hover,
+.lodd-btn-figma--white:focus-visible {
+	background-color: var(--lodd-grey-50);
+	color: #43525a;
+}
+
+/* Header Contact us — Figma 170×48, 5px, green outline, 18px */
+.lodd-header-cta {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-width: 170px;
+	min-height: 48px;
+	padding: 0 1.25rem;
+	border: 1px solid var(--lodd-brand);
+	border-radius: var(--lodd-radius-btn);
+	background: transparent;
+	color: var(--lodd-brand);
+	font-family: "Readex Pro", var(--lodd-font-sans);
+	font-size: 1.125rem;
+	font-weight: 400;
+	line-height: 1.15;
+	text-decoration: none;
+}
+
+.lodd-header-cta:hover,
+.lodd-header-cta:focus-visible {
+	background-color: var(--lodd-brand);
+	border-color: var(--lodd-brand);
+	color: #ffffff;
+}
+
+/* Header & footer (logo sits on black in asset) */
+.lodd-site-header {
+	background-color: #000000;
+	padding-top: 0.75rem;
+	padding-bottom: 0.75rem;
+}
+
+.lodd-site-header__inner {
+	padding-inline: var(--lodd-gutter-x);
+	max-width: 100%;
+}
+
+.lodd-logo {
+	display: block;
+	width: auto;
+	height: 2.5rem;
+	max-width: 100%;
+}
+
+@media (min-width: 1024px) {
+	.lodd-site-header .lodd-logo {
+		height: 2.75rem;
+	}
+}
+
+.lodd-nav-link {
+	display: block;
+	padding: 0.5rem 0.75rem;
+	color: rgba(255, 255, 255, 0.9);
+	font-size: 0.9375rem;
+	letter-spacing: 0.02em;
+	text-decoration: none;
+	transition: color 0.15s ease;
+}
+
+.lodd-nav-link:hover,
+.lodd-nav-link:focus-visible {
+	color: var(--lodd-green);
+}
+
+.lodd-nav-toggle__icon {
+	display: block;
+	width: 1.5rem;
+	height: 2px;
+	background: currentColor;
+	box-shadow: 0 -6px 0 currentColor, 0 6px 0 currentColor;
+}
+
+.lodd-main-nav {
+	display: none;
+}
+
+.lodd-main-nav.is-open {
+	display: block;
+}
+
+@media (min-width: 1024px) {
+	.lodd-main-nav {
+		display: flex !important;
+	}
+}
+
+/* Language switcher: always EN (left) then AR (right), even on Arabic pages */
+.lodd-lang-switcher {
+	direction: ltr;
+	unicode-bidi: isolate;
+}
+
+.lodd-lang-switcher__list {
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	gap: 0.625rem;
+}
+
+.lodd-lang-switcher__item {
+	display: flex;
+	align-items: center;
+}
+
+.lodd-lang-switcher__item + .lodd-lang-switcher__item::before {
+	content: "";
+	display: inline-block;
+	width: 1px;
+	height: 0.875rem;
+	margin-right: 0.625rem;
+	background-color: rgba(255, 255, 255, 0.35);
+}
+
+.lodd-lang-switcher__link,
+.lodd-lang-switcher__current {
+	font-size: 0.8125rem;
+	font-weight: 600;
+	letter-spacing: 0.06em;
+	text-decoration: none;
+}
+
+.lodd-lang-switcher__link {
+	color: rgba(255, 255, 255, 0.65);
+	transition: color 0.15s ease;
+}
+
+.lodd-lang-switcher__link:hover,
+.lodd-lang-switcher__link:focus-visible {
+	color: var(--lodd-green);
+}
+
+.lodd-lang-switcher__current {
+	color: var(--lodd-white);
+}
+
+.lodd-figma-wrap {
+	max-width: 1440px;
+	margin-left: auto;
+	margin-right: auto;
+	padding-left: clamp(1.25rem, 12.5vw, 240px);
+	padding-right: clamp(1.25rem, 12.5vw, 240px);
+	box-sizing: content-box;
+}
+
+/* Footer — Figma V2 Rectangle 1295: #43525A @ 10% panel, logo / menu / social column */
+.lodd-site-footer {
+	color: var(--lodd-charcoal);
+	font-family: "Readex Pro", var(--lodd-font-sans);
+}
+
+.lodd-site-footer__panel {
+	margin-inline: clamp(0.5rem, 2vw, 1rem);
+	padding-block: clamp(2.5rem, 4vw, 4.5rem);
+	background: rgba(67, 82, 90, 0.1);
+	border-radius: var(--lodd-radius-card);
+}
+
+.lodd-site-footer__grid {
+	display: grid;
+	grid-template-columns: 1fr;
+	gap: 2rem;
+	align-items: start;
+}
+
+@media (min-width: 768px) {
+	.lodd-site-footer__grid {
+		grid-template-columns: 1fr 1fr auto;
+	}
+}
+
+.lodd-site-footer__brand img {
+	display: block;
+	width: 103px;
+	height: auto;
+}
+
+.lodd-site-footer__menu,
+.lodd-site-footer__legal-menu,
+.lodd-site-footer__social {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.lodd-site-footer__menu {
+	display: grid;
+	gap: 0.75rem;
+}
+
+.lodd-site-footer__link,
+.lodd-site-footer__legal-link {
+	color: inherit;
+	text-decoration: none;
+	transition: color 0.15s ease;
+}
+
+.lodd-site-footer__link {
+	font-size: 1rem;
+}
+
+.lodd-site-footer__link:hover,
+.lodd-site-footer__link:focus-visible,
+.lodd-site-footer__legal-link:hover,
+.lodd-site-footer__legal-link:focus-visible {
+	color: var(--lodd-brand);
+}
+
+.lodd-site-footer__social {
+	display: flex;
+	gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+	.lodd-site-footer__social {
+		flex-direction: column;
+	}
+}
+
+.lodd-site-footer__social a {
+	display: flex;
+	color: var(--lodd-charcoal);
+	transition: color 0.15s ease, transform 0.2s ease;
+}
+
+.lodd-site-footer__social a:hover,
+.lodd-site-footer__social a:focus-visible {
+	color: var(--lodd-brand);
+	transform: translateY(-2px);
+}
+
+.lodd-social-icon {
+	display: block;
+	width: 20px;
+	height: 20px;
+}
+
+.lodd-site-footer__legal {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 0.75rem 1.5rem;
+	padding-block: 1.25rem 1.5rem;
+	font-size: 0.875rem;
+	color: rgba(67, 82, 90, 0.75);
+}
+
+.lodd-site-footer__legal-menu {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 1.5rem;
+}
+
+/* Button arrow nudges toward the reading direction on hover */
+.lodd-btn-figma__arrow {
+	transition: translate 0.2s ease;
+}
+
+.lodd-btn-figma:hover .lodd-btn-figma__arrow,
+.lodd-btn-figma:focus-visible .lodd-btn-figma__arrow {
+	translate: 4px 0;
+}
+
+[dir="rtl"] .lodd-btn-figma:hover .lodd-btn-figma__arrow,
+[dir="rtl"] .lodd-btn-figma:focus-visible .lodd-btn-figma__arrow {
+	translate: -4px 0;
+}
+
+/* Skip link (visible on keyboard focus) */
+.lodd-skip-link {
+	position: absolute;
+	inset-inline-start: 1rem;
+	top: -100px;
+	z-index: 2000;
+	padding: 0.75rem 1rem;
+	background: var(--lodd-brand);
+	color: #fff;
+	border-radius: var(--lodd-radius-btn);
+	text-decoration: none;
+}
+
+.lodd-skip-link:focus {
+	top: 1rem;
+}
+
+/* Arabic: Readex Pro covers Arabic glyphs; avoid tracking on Arabic text */
+:lang(ar) body,
+:lang(ar) .lodd-nav-link,
+:lang(ar) .lodd-header-cta {
+	font-family: "Readex Pro", var(--lodd-font-sans);
+	letter-spacing: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.lodd-btn-figma__arrow,
+	.lodd-site-footer__social a {
+		transition: none;
+	}
+}

@@ -1,0 +1,13 @@
+# Dependencies / local env
+node_modules/
+.env
+
+# Local design exports and assessment brief (not part of the theme)
+design/
+*.pdf
+*:Zone.Identifier
+*Zone.Identifier
+
+# OS / editor
+.DS_Store
+Thumbs.db

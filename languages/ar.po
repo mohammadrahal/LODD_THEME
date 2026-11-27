@@ -1,0 +1,234 @@
+# Copyright (C) 2026 LODD
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: LODD 2.0.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: lodd-theme\n"
+"Language: ar\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
+
+msgid "carousel"
+msgstr "عرض دوّار"
+
+#, php-format
+msgid "%1$d of %2$d"
+msgstr "%1$d من %2$d"
+
+#, php-format
+msgid "More about %s"
+msgstr "المزيد عن %s"
+
+msgid "Sector carousel"
+msgstr "التنقل بين القطاعات"
+
+msgid "Previous"
+msgstr "السابق"
+
+msgid "Next"
+msgstr "التالي"
+
+msgid "Pause background video"
+msgstr "إيقاف الفيديو مؤقتًا"
+
+msgid "Latest"
+msgstr "الأحدث"
+
+msgid "No posts found."
+msgstr "لا توجد مقالات."
+
+msgid "Social links"
+msgstr "روابط التواصل الاجتماعي"
+
+msgid "Leave empty to hide this icon."
+msgstr "اتركه فارغًا لإخفاء هذه الأيقونة."
+
+msgid "Play background video"
+msgstr "تشغيل الفيديو"
+
+msgid "Defining the future of logistics"
+msgstr "رسم ملامح مستقبل الخدمات اللوجستية"
+
+msgid "LODD is changing the way we think about logistics"
+msgstr "تُعيد LODD صياغة مفهومنا للخدمات اللوجستية."
+
+msgid "In our fast-evolving world, the logistics paradigm must be reimagined. Customers are expecting greater flexibility and faster delivery. Road congestion is increasing, complicating and slowing all types of deliveries."
+msgstr "في عالمنا سريع التطور، أصبح من الضروري إعادة تصور مفهوم الخدمات اللوجستية. يتطلع العملاء إلى مزيد من المرونة وسرعة التوصيل، في حين يزداد الازدحام المروري، مما يجعل مختلف أنواع عمليات التوصيل أكثر تعقيدًا وبطئًا."
+
+msgid "By bringing together the latest developments in civilian unmanned aerial vehicles (UAVs) technology, over-the-horizon traffic management, and AI-powered software, we are providing customers with a seamless logistics solution that improves the customer experience with faster more flexible delivery options for all types of cargo and destinations."
+msgstr "من خلال دمج أحدث التطورات في تقنيات الطائرات المسيّرة المدنية (UAVs)، وأنظمة إدارة حركة المرور خارج نطاق الرؤية، والبرمجيات المدعومة بالذكاء الاصطناعي، نقدم لعملائنا حلولًا لوجستية متكاملة وسلسة، ترتقي بتجربة العملاء من خلال توفير خيارات توصيل أسرع وأكثر مرونة لمختلف أنواع الشحنات والوجهات."
+
+msgid "Ground delivery fleets continue to grow, producing ever-more emissions in cities already struggling to improve air quality and reduce urban CO2 levels, while also increasing demand on public and private road infrastructure, increasing costs for everyone."
+msgstr "تواصل أساطيل التوصيل البرية نموّها، مما يؤدي إلى زيادة الانبعاثات في المدن التي تواجه بالفعل تحديات في تحسين جودة الهواء وخفض مستويات ثاني أكسيد الكربون (CO₂). كما يؤدي ذلك إلى زيادة الضغط على البنية التحتية للطرق العامة والخاصة، وارتفاع التكاليف على الجميع."
+
+msgid "Our fleet of all-electric and hybrid-propulsion UAVs helps achieve significant emission reductions, reduced road traffic, enhanced quality of life, and improved business environment."
+msgstr "يساهم أسطولنا من الطائرات المسيّرة الكهربائية بالكامل والهجينة في تحقيق خفض كبير في الانبعاثات، وتقليل الازدحام المروري، وتحسين جودة الحياة، وتهيئة بيئة أعمال أكثر تطورًا واستدامة."
+
+msgid "About LODD"
+msgstr "نبذة عن LODD"
+
+msgid "Who we are"
+msgstr "من نحن؟"
+
+msgid "Abu Dhabi-based LODD is transforming the civilian logistics experience by leveraging automation, autonomous aerial vehicles, and AI-enabled software to help customers simplify operations, reduce costs, improve sustainability, and speed delivery."
+msgstr "تعمل شركة LODD، التي تتخذ من أبوظبي مقرًا لها، على إحداث تحول في قطاع الخدمات اللوجستية المدنية، من خلال توظيف الأتمتة والمركبات الجوية ذاتية التشغيل والبرمجيات المدعومة بالذكاء الاصطناعي، لمساعدة عملائها على تبسيط العمليات، وخفض التكاليف، وتعزيز الاستدامة، وتسريع عمليات التوصيل."
+
+msgid "Explore our solutions"
+msgstr "استكشف حلولنا"
+
+msgid "Middle mile"
+msgstr "التوصيل في المرحلة المتوسطة (Middle Mile)"
+
+msgid "E-commerce, courier, freight forwarders or others looking to efficiently move a pallet of goods from one city to another or across town. Industrial customers, including oil & gas, who require delivery of heavier spare parts or equipment. These shipments can include cargo weighing up to 250 kg."
+msgstr "نقدم حلولًا للشركات العاملة في التجارة الإلكترونية، وخدمات البريد السريع، وشركات الشحن، وغيرها من الجهات التي تسعى إلى نقل منصات البضائع بكفاءة من مدينة إلى أخرى أو داخل المدينة نفسها. كما نخدم القطاعات الصناعية، بما فيها قطاع النفط والغاز، التي تحتاج إلى توصيل قطع الغيار الثقيلة والمعدات. ويمكن أن تشمل هذه الشحنات بضائع يصل وزنها إلى 250 كغ."
+
+msgid "Last mile"
+msgstr "التوصيل في المرحلة الأخيرة (Last Mile)"
+
+msgid "E-commerce solutions for delivery of products with weights of 3-5kg to consumers, critical delivery of essential medicines to hospitals and clinics, or urgent delivery of parts or replacements to factories."
+msgstr "حلول للتجارة الإلكترونية تتيح توصيل المنتجات التي يتراوح وزنها بين 3 و5 كغ إلى المستهلكين، بالإضافة إلى توصيل الأدوية الأساسية بشكل عاجل إلى المستشفيات والعيادات، أو إيصال قطع الغيار والبدائل الضرورية إلى المصانع في أسرع وقت."
+
+msgid "Explore"
+msgstr "استكشف"
+
+msgid "Solutions"
+msgstr "الحلول"
+
+msgid "Operating a fleet of UAVs with diverse range and payload capacities, we provide complete logistics solutions for last-mile and middle-mile delivery."
+msgstr "من خلال تشغيل أسطول من الطائرات المسيّرة (UAVs) المتنوعة من حيث مدى الطيران وقدرات الحمولة، نقدم حلولًا لوجستية متكاملة لعمليات التوصيل في المرحلة الأخيرة والمرحلة المتوسطة من سلسلة الإمداد."
+
+msgid "Safety & Privacy"
+msgstr "السلامة والخصوصية"
+
+msgid "All of our UAVs, our flight protocols and our maintenance operations comply with local and international civilian airspace standards, including those of the UAE General Civil Aviation Authority, the US Federal Aviation Authority and the European Union Aviation Safety Agency."
+msgstr "تلتزم جميع طائراتنا المسيّرة، وبروتوكولات الطيران وإجراءات الصيانة الخاصة بها، بمعايير الطيران المدني المحلية والدولية، بما في ذلك معايير الهيئة العامة للطيران المدني في دولة الإمارات العربية المتحدة، وإدارة الطيران الفيدرالية الأمريكية، ووكالة سلامة الطيران التابعة للاتحاد الأوروبي."
+
+msgid "While relying on black and white visual images for navigation, the UAVs do not capture, record or transmit images of the terrain they overfly, ensuring privacy for homes and businesses beneath their flight paths."
+msgstr "وعلى الرغم من اعتماد الطائرات المسيّرة على الصور المرئية بالأبيض والأسود لأغراض الملاحة، فإنها لا تلتقط أو تسجّل أو تنقل أي صور للتضاريس والمناطق التي تحلّق فوقها، مما يضمن حماية خصوصية المنازل والشركات الواقعة ضمن مسارات رحلاتها."
+
+msgid "Command & Control"
+msgstr "القيادة والتحكم"
+
+msgid "We deploy one of the world’s most advanced unmanned air traffic management (UTM) systems. Continually updated and enhanced, our UTM ensures our UAVs operate safety in civilian airspace both day and night, and in all types of weather conditions."
+msgstr "نعتمد أحد أكثر أنظمة إدارة الحركة الجوية للطائرات المسيّرة (UTM) تطورًا على مستوى العالم. ويضمن نظامنا، الذي يخضع للتحديث والتطوير المستمر، تشغيل طائراتنا المسيّرة بأمان في المجال الجوي المدني، ليلًا ونهارًا، وفي مختلف الظروف الجوية."
+
+msgid "Traffic Management"
+msgstr "إدارة الحركة الجوية"
+
+msgid "We ensure safety, optimise flight paths and automate deconfliction by deploying advanced unmanned air traffic management across civilian airspace."
+msgstr "نضمن سلامة العمليات، ونحسّن مسارات الطيران، ونؤتمت عمليات تجنّب تعارض المسارات، من خلال تطبيق أنظمة متطورة لإدارة حركة الطائرات المسيّرة في المجال الجوي المدني."
+
+msgid "Ground handling"
+msgstr "المناولة الأرضية"
+
+msgid "Automated ground handling and unmanned aircraft traffic management with minimal operator guidance support reliable cargo delivery."
+msgstr "تتيح أنظمة المناولة الأرضية المؤتمتة وإدارة حركة الطائرات دون طيار، مع الحد الأدنى من تدخل المشغّلين، تنفيذ عمليات توصيل الشحنات بموثوقية وكفاءة."
+
+msgid "Logistics Management"
+msgstr "إدارة الخدمات اللوجستية"
+
+msgid "End-to-end logistics management including scheduling, asset serviceability, real-time tracking, delivery notification, and billing and data management."
+msgstr "نوفر إدارة متكاملة للعمليات اللوجستية من البداية إلى النهاية، تشمل جدولة الرحلات، ومراقبة جاهزية الأصول والمعدات، والتتبع الفوري، وإشعارات التسليم، وإدارة الفواتير والبيانات."
+
+msgid "Our Technologies"
+msgstr "تقنياتنا"
+
+msgid "We are developing and integrating the world’s leading technologies in the civilian logistic sector to create solutions that meet customer experience expectations and the logistics industry’s demanding requirements."
+msgstr "نعمل على تطوير ودمج أحدث التقنيات الرائدة عالميًا في قطاع الخدمات اللوجستية المدنية، بهدف ابتكار حلول تلبي تطلعات العملاء وتواكب المتطلبات المتزايدة لصناعة الخدمات اللوجستية."
+
+msgid "We procure the best vertical takeoff and landing (VTOL) platforms available domestically and internationally. When we can’t find the vehicle we require, we have the capabilities to develop our own drone platforms in conjunction with partners."
+msgstr "نحرص على توفير أفضل منصات الطائرات ذات الإقلاع والهبوط العمودي (VTOL)، سواء من الأسواق المحلية أو العالمية. وعندما لا نجد الطائرة التي تلبي احتياجاتنا، نمتلك الإمكانيات اللازمة لتطوير منصات طائرات مسيّرة خاصة بنا، بالتعاون مع شركائنا."
+
+msgid "e-Commerce"
+msgstr "التجارة الإلكترونية"
+
+msgid "It is increasingly important for e-commerce platforms to meet rising consumer expectations when it comes to delivery flexibility and speed."
+msgstr "أصبح من الضروري بشكل متزايد لمنصات التجارة الإلكترونية مواكبة توقعات المستهلكين المتنامية، لا سيما فيما يتعلق بمرونة خيارات التوصيل وسرعتها."
+
+msgid "Freight forwarders"
+msgstr "شركات الشحن والخدمات اللوجستية"
+
+msgid "Rising road congestion that is slowing and adding uncertainty to cargo delivery and transfers, alongside customer efforts to reduce supply-chain emissions, creates an opportunity for airborne cargo transfers."
+msgstr "يؤدي تزايد الازدحام المروري إلى إبطاء عمليات نقل وتسليم البضائع وزيادة صعوبة التنبؤ بمواعيد وصولها. وبالتزامن مع سعي الشركات إلى تقليل الانبعاثات الناتجة عن سلاسل الإمداد، تبرز فرصة جديدة للاستفادة من النقل الجوي للبضائع."
+
+msgid "Healthcare"
+msgstr "الرعاية الصحية"
+
+msgid "The timely delivery of medical resources can make the difference for a critically ill patient. Our healthcare solutions provide hospitals and clinics with some of the fastest around-the-clock delivery options available."
+msgstr "قد يُحدث التوصيل في الوقت المناسب للإمدادات الطبية فرقًا حاسمًا في حياة المرضى ذوي الحالات الحرجة. توفر حلولنا لقطاع الرعاية الصحية للمستشفيات والعيادات خيارات توصيل سريعة وموثوقة على مدار الساعة."
+
+msgid "Oil & gas"
+msgstr "النفط والغاز"
+
+msgid "Keeping assets operating is essential for the oil and gas sector at any stage of the production process."
+msgstr "يُعد ضمان استمرارية تشغيل الأصول والمعدات أمرًا بالغ الأهمية لقطاع النفط والغاز في جميع مراحل عمليات الإنتاج."
+
+msgid "Sectors"
+msgstr "القطاعات"
+
+msgid "LODD’s end-to-end logistics solutions meet the demanding needs of diverse industries, where speed and quality are equally important."
+msgstr "تلبي حلول LODD اللوجستية المتكاملة احتياجات مجموعة واسعة من القطاعات والصناعات، حيث تُعد السرعة والجودة عاملين أساسيين لا يمكن التنازل عن أي منهما."
+
+msgid "Explore Sector"
+msgstr "استكشف القطاعات"
+
+msgid "Want to see more LODD latest news?"
+msgstr "هل ترغب في الاطلاع على آخر أخبار LODD؟"
+
+msgid "News"
+msgstr "الأخبار"
+
+msgid "here"
+msgstr "هنا"
+
+msgid "Careers"
+msgstr "الوظائف"
+
+msgid "At LODD, we are transforming the way logistics is implemented."
+msgstr "في LODD، نعمل على إحداث تحول جذري في أساليب تقديم الخدمات اللوجستية."
+
+#, php-format
+msgid "We are a diverse team of passionate engineers, technologists and logistics experts working to redefine the way the world moves cargo. If you are as excited about the future of logistics as we are and want to join a young company operating with speed and purpose, contact us %s."
+msgstr "نحن فريق متنوع يضم مهندسين ومتخصصين في التكنولوجيا وخبراء في الخدمات اللوجستية، يجمعنا الشغف بالابتكار والعمل على إعادة تعريف الطريقة التي ينقل بها العالم البضائع. إذا كنت تشاركنا الحماس لمستقبل الخدمات اللوجستية، وترغب في الانضمام إلى شركة ناشئة تعمل بروح الابتكار والسرعة ووضوح الأهداف، تواصل معنا %s."
+
+msgid "Apply Now"
+msgstr "قدّم طلبك الآن"
+
+msgid "Primary menu"
+msgstr "القائمة الرئيسية"
+
+msgid "Footer menu"
+msgstr "قائمة التذييل"
+
+msgid "Footer legal links"
+msgstr "روابط قانونية في التذييل"
+
+msgid "LODD theme:"
+msgstr "قالب LODD:"
+
+msgid "Polylang’s default language should be English. Existing content is the English version; add Arabic as translations."
+msgstr "يجب أن تكون الإنجليزية هي اللغة الافتراضية في Polylang. المحتوى الحالي هو النسخة الإنجليزية؛ أضف العربية كترجمات."
+
+msgid "Open Languages"
+msgstr "فتح إعدادات اللغات"
+
+msgid "and use “Set default” on English. Also set Settings → General → Site Language to English."
+msgstr "واستخدم «تعيين كافتراضي» على الإنجليزية. واضبط أيضًا الإعدادات ← عام ← لغة الموقع على الإنجليزية."
+
+msgid "For English at / and Arabic at /ar/, set Polylang → Settings → URL modifications to “The language is set from the directory name in pretty permalinks”, and enable “Hide URL language information for default language”."
+msgstr "لعرض الإنجليزية على / والعربية على /ar/، اضبط Polylang ← الإعدادات ← تعديلات الروابط على «تُحدَّد اللغة من اسم المجلد في الروابط الدائمة»، وفعّل «إخفاء معلومات اللغة في الرابط للغة الافتراضية»."
+
+msgid "Open URL settings"
+msgstr "فتح إعدادات الروابط"
+
+msgid "Join our team"
+msgstr "انضم إلى فريقنا"
+
+msgid "We are always looking for people who want to shape the future of logistics."
+msgstr "نبحث دائمًا عن أشخاص يطمحون إلى صياغة مستقبل الخدمات اللوجستية."
+
+msgid "Get in touch"
+msgstr "تواصل معنا"
+

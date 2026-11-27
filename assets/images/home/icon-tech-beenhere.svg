@@ -1,0 +1,10 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="33.6" height="33.6" viewBox="0 0 33.6 33.6" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="beenhere">
+<mask id="mask0_0_179" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="34" height="34">
+<rect id="Bounding box" width="33.6" height="33.6" fill="white"/>
+</mask>
+<g mask="url(#mask0_0_179)">
+<path id="beenhere_2" d="M16.8016 32.2L6.72156 24.64C6.37156 24.3833 6.0974 24.0567 5.89906 23.66C5.70073 23.2633 5.60156 22.8433 5.60156 22.4V5.6C5.60156 4.83 5.87573 4.17084 6.42406 3.6225C6.9724 3.07417 7.63156 2.8 8.40156 2.8H25.2016C25.9716 2.8 26.6307 3.07417 27.1791 3.6225C27.7274 4.17084 28.0016 4.83 28.0016 5.6V22.4C28.0016 22.8433 27.9024 23.2633 27.7041 23.66C27.5057 24.0567 27.2316 24.3833 26.8816 24.64L16.8016 32.2ZM16.8016 28.7L25.2016 22.4V5.6H8.40156V22.4L16.8016 28.7ZM15.3316 21L23.2416 13.09L21.2816 11.06L15.3316 17.01L12.3916 14.07L10.3616 16.03L15.3316 21Z" fill="white"/>
+</g>
+</g>
+</svg>

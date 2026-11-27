@@ -166,8 +166,8 @@ Typography uses `clamp()` between mobile and desktop sizes.
 - **Footer:** the Figma file has no Arabic footer, so the footer mirrors the English one. Social URLs (YouTube, X) are placeholders. LinkedIn points to the real company page.
 - **Terms of use / Privacy Policy** link to placeholder URLs (Privacy Policy is a draft page).
 - **Missing assets / placeholders:**
-  - Hero video: `assets/video/hero-drone-delivery.mp4`. ✏️ *Confirm the source (Figma or a stock placeholder).*
-  - ✏️ *List any images that are not Figma exports.*
+  - All images and icons were exported from Figma. Photos and the hero video were uploaded to the Media Library and assigned through ACF on both language versions. Copies in `assets/images/home/` act only as fallbacks if a field is cleared.
+  - Icons (SVG) stay as theme assets because WordPress blocks SVG uploads by default. Editors can still replace any icon by uploading a PNG in the icon field.
   - The header logo PNG has a black plate (the Figma export). The footer uses the vector `footer-logo.svg`.
 
 ---

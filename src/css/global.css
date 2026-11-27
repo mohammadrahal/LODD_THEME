@@ -36,6 +36,22 @@
 	@apply max-w-full;
 }
 
+@media (max-width: 1023.98px) {
+	.lodd-site-header__inner {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+	}
+
+	.lodd-nav-toggle {
+		display: block;
+	}
+
+	.lodd-site-header__utilities {
+		display: none !important;
+	}
+}
+
 .lodd-logo {
 	@apply block h-10 w-auto max-w-full;
 }
@@ -95,7 +111,7 @@
 	.lodd-main-nav {
 		position: fixed;
 		top: 0;
-		left: 0;
+		inset-inline-start: 0;
 		z-index: 2;
 		display: flex;
 		flex-direction: column;
@@ -106,12 +122,17 @@
 		overflow-y: auto;
 		background: rgba(0, 0, 0, 0.92);
 		box-shadow: 4px 0 24px rgba(0, 0, 0, 0.25);
-		transform: translateX(-100%);
 		visibility: hidden;
 		pointer-events: none;
 		transition:
 			transform 0.35s ease,
 			visibility 0.35s ease;
+		transform: translateX(-100%);
+	}
+
+	[dir="rtl"] .lodd-main-nav {
+		box-shadow: -4px 0 24px rgba(0, 0, 0, 0.25);
+		transform: translateX(100%);
 	}
 
 	.lodd-main-nav.is-open {
@@ -158,11 +179,31 @@
 		display: none !important;
 	}
 
+	.lodd-nav-toggle {
+		display: none;
+	}
+
+	.lodd-site-header__inner {
+		display: grid;
+		grid-template-columns: auto minmax(0, 1fr) auto;
+		align-items: center;
+		column-gap: clamp(0.75rem, 2vw, 1.5rem);
+	}
+
+	.lodd-site-header__brand {
+		grid-column: 1;
+		grid-row: 1;
+		justify-self: start;
+	}
+
 	.lodd-main-nav {
 		position: static;
-		display: flex !important;
-		flex-direction: row;
+		grid-column: 2;
+		grid-row: 1;
+		display: flex;
+		justify-content: center;
 		width: auto;
+		min-width: 0;
 		max-width: none;
 		height: auto;
 		padding: 0;
@@ -174,29 +215,28 @@
 		pointer-events: auto;
 	}
 
-	.lodd-site-header__inner {
-		position: relative;
-	}
-
 	.lodd-navbar-inner {
-		flex-direction: row;
-		align-items: center;
-		justify-content: flex-end;
+		display: flex;
+		justify-content: center;
+		width: 100%;
+		min-width: 0;
 	}
 
-	/* Center link row on the header bar, not only the space beside the logo */
 	.lodd-navbar-inner .lodd-nav-list {
-		position: absolute;
-		inset-inline-start: 50%;
-		top: 50%;
-		z-index: 1;
-		translate: -50% -50%;
+		flex-wrap: nowrap;
+		gap: 0.125rem;
 		margin-inline: 0;
+		max-width: 100%;
+	}
+
+	.lodd-site-header__utilities {
+		grid-column: 3;
+		grid-row: 1;
+		justify-self: end;
+		margin-top: 0;
 	}
 
 	.lodd-navbar-actions {
-		position: relative;
-		z-index: 2;
 		width: auto;
 		margin-inline-start: 0;
 		padding-top: 0;
@@ -206,6 +246,17 @@
 	.lodd-navbar-actions .lodd-header-cta {
 		width: auto;
 		max-width: none;
+	}
+
+	:lang(ar) .lodd-nav-link {
+		padding-inline: 0.35rem;
+		font-size: 0.875rem;
+	}
+
+	:lang(ar) .lodd-header-cta {
+		min-width: 8.75rem;
+		padding-inline: 0.875rem;
+		font-size: 1rem;
 	}
 }
 

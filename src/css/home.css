@@ -56,6 +56,10 @@
 }
 
 .lodd-hero {
+	--lodd-content-edge: max(
+		var(--container-pad),
+		calc((100% - min(100%, var(--lodd-container-max))) / 2 + var(--container-pad))
+	);
 	min-height: 100vh;
 	min-height: 100dvh;
 	padding-top: 6rem;
@@ -100,8 +104,8 @@
 
 .lodd-hero__video-toggle {
 	position: absolute;
-	inset-inline-end: 0;
-	bottom: 0;
+	inset-inline-end: var(--lodd-content-edge);
+	bottom: clamp(3rem, 7.4vh, 80px);
 	z-index: 2;
 	width: 51px;
 	height: 51px;

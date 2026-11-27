@@ -48,6 +48,8 @@
 @layer base {
 	:root {
 		--container-pad: 1rem;
+		/* Matches Tailwind `container` 2xl cap (used to align full-bleed hero controls). */
+		--lodd-container-max: 96rem;
 	}
 
 	@media (width >= 40rem) {

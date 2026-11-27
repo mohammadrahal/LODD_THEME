@@ -125,18 +125,31 @@ function lodd_footer_menu_location( $part ) {
 }
 
 /**
- * Header navigation: primary links, language switcher, contact CTA.
+ * Language switcher + contact CTA (header utility cluster).
+ *
+ * @param string $wrapper_class Extra classes on the wrapper (mobile drawer vs desktop bar).
+ */
+function lodd_render_header_actions( $wrapper_class = '' ) {
+	$class = trim( 'lodd-navbar-actions flex flex-col items-center gap-4 lg:flex-row lg:flex-wrap lg:gap-3 ' . $wrapper_class );
+	?>
+	<div class="<?php echo esc_attr( $class ); ?>">
+		<?php lodd_render_language_switcher(); ?>
+		<a class="lodd-header-cta" href="<?php echo esc_url( lodd_pll_page_url( 'contact' ) ); ?>">
+			<?php lodd_e( 'Contact us' ); ?>
+		</a>
+	</div>
+	<?php
+}
+
+/**
+ * Header navigation: primary links; utilities in drawer on small screens only.
  */
 function lodd_primary_nav() {
+	$nav_list_class = 'lodd-nav-list list-none m-0 p-0 flex flex-col lg:flex-row lg:flex-nowrap lg:items-center text-center lg:text-start';
 	?>
-	<div class="lodd-navbar-inner w-full lg:flex lg:items-center">
-		<?php lodd_render_menu( 'primary', 'lodd-nav-list list-none m-0 p-0 flex flex-col lg:flex-row lg:items-center text-center lg:text-start', 'lodd-nav-link' ); ?>
-		<div class="lodd-navbar-actions flex flex-col items-center gap-4 mt-3 lg:mt-0 lg:flex-row lg:flex-wrap lg:gap-3">
-			<?php lodd_render_language_switcher(); ?>
-			<a class="lodd-header-cta" href="<?php echo esc_url( lodd_pll_page_url( 'contact' ) ); ?>">
-				<?php lodd_e( 'Contact us' ); ?>
-			</a>
-		</div>
+	<div class="lodd-navbar-inner w-full">
+		<?php lodd_render_menu( 'primary', $nav_list_class, 'lodd-nav-link' ); ?>
+		<?php lodd_render_header_actions( 'mt-3 lg:hidden' ); ?>
 	</div>
 	<?php
 }

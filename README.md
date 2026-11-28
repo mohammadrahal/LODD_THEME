@@ -25,15 +25,12 @@ Optional (installed on the dev site, not required by the theme): Classic Editor,
 
 ## 2. Installation
 
-### Option A — restore the full-site backup (recommended for review)
+### **Option A — restore the full-site backup (recommended for review)**
 
 1. Create an empty WordPress site (any host or local tool: DevKinsta, LocalWP, …).
-2. Import `lodd-auto-db.sql` into its database.
-3. Replace `wp-content/` with the one from the backup archive.
-4. If the domain differs from `http://lodd-auto.local`, run:
-   ```bash
-   wp search-replace 'http://lodd-auto.local' 'https://your-domain.test' --all-tables
-   ```
+2. Install and activate **UpdraftPlus**.
+3. Go to **UpdraftPlus → Backup / Restore**, upload all the provided backup files (database, plugins, themes, uploads, others).
+4. Click **Restore**, select all components, and run it.
 5. Visit **Settings → Permalinks** and click *Save* once to flush rewrite rules.
 
 ### Option B — theme only (fresh install)
